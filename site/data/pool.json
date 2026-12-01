@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-01T18:39+00:00",
+ "generated": "2026-12-01T19:08+00:00",
  "as_of": "2026-12-01",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -47,7 +47,7 @@
     11.7,
     11.0,
     10.2,
-    8.6,
+    8.7,
     6.6,
     4.1,
     1.4,
@@ -237,9 +237,9 @@
    "win_pct": 8.3,
    "finish_odds": [
     8.3,
-    10.0,
+    9.9,
     11.2,
-    11.6,
+    11.5,
     11.5,
     11.4,
     10.9,
@@ -265,7 +265,7 @@
    "win_pct": 3.5,
    "finish_odds": [
     3.5,
-    5.2,
+    5.3,
     6.2,
     7.7,
     9.3,
@@ -4099,8 +4099,8 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 99.2,
-   "proj_left": 73.2,
+   "proj": 99.1,
+   "proj_left": 73.1,
    "games_left": 60.0,
    "proj_gp": 80.0,
    "sources": {
@@ -5628,7 +5628,7 @@
    "sources": {
     "ESPN": 42.6,
     "NHL.com": null,
-    "CBS": 41.1,
+    "CBS": 41.2,
     "HockeyBangers": null
    },
    "age": 26.4,
@@ -5777,7 +5777,7 @@
    "sources": {
     "ESPN": 86.2,
     "NHL.com": null,
-    "CBS": 78.3,
+    "CBS": 78.4,
     "HockeyBangers": null
    },
    "age": 32.4,
@@ -6593,7 +6593,7 @@
    "sources": {
     "ESPN": 84.6,
     "NHL.com": 88.2,
-    "CBS": 88.8,
+    "CBS": 88.7,
     "HockeyBangers": 87.5
    },
    "age": 20.8,
@@ -6705,7 +6705,7 @@
    "sources": {
     "ESPN": 83.6,
     "NHL.com": null,
-    "CBS": 73.5,
+    "CBS": 73.6,
     "HockeyBangers": null
    },
    "age": 31.3,
@@ -7069,8 +7069,8 @@
     "GWG": 6,
     "HT": 0
    },
-   "proj": 83.1,
-   "proj_left": 57.1,
+   "proj": 83.0,
+   "proj_left": 57.0,
    "games_left": 58.0,
    "proj_gp": 82.0,
    "sources": {
@@ -7113,7 +7113,7 @@
    "sources": {
     "ESPN": 39.0,
     "NHL.com": 43.2,
-    "CBS": 45.7,
+    "CBS": 45.8,
     "HockeyBangers": 38.3
    },
    "age": 32.9,
@@ -7646,14 +7646,14 @@
     "SO": 2,
     "G": 0
    },
-   "proj": 72.4,
-   "proj_left": 43.4,
+   "proj": 72.3,
+   "proj_left": 43.3,
    "games_left": 32.0,
    "proj_gp": 49.0,
    "sources": {
     "ESPN": null,
     "NHL.com": null,
-    "CBS": 72.4,
+    "CBS": 72.3,
     "HockeyBangers": null
    },
    "age": 22.0
@@ -7819,6 +7819,39 @@
    "age": 24.1
   },
   {
+   "nhl_id": 8482221,
+   "espn_id": 4894487,
+   "df_id": 33010,
+   "slug": "devon-levi",
+   "name": "Devon Levi",
+   "pos": "G",
+   "nhl_team": "EDM",
+   "number": 27,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482221.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4894487.png",
+   "injury": null,
+   "points": 25,
+   "gp": 15,
+   "stats": {
+    "GS": 15,
+    "W": 11,
+    "OTL": 0,
+    "SO": 1,
+    "G": 0
+   },
+   "proj": 60.8,
+   "proj_left": 35.8,
+   "games_left": 26.0,
+   "proj_gp": 41.0,
+   "sources": {
+    "ESPN": null,
+    "NHL.com": null,
+    "CBS": 60.8,
+    "HockeyBangers": null
+   },
+   "age": 24.9
+  },
+  {
    "nhl_id": 8482702,
    "espn_id": 4874899,
    "df_id": 34617,
@@ -7849,39 +7882,6 @@
     "HockeyBangers": 57.0
    },
    "age": 23.8
-  },
-  {
-   "nhl_id": 8482221,
-   "espn_id": 4894487,
-   "df_id": 33010,
-   "slug": "devon-levi",
-   "name": "Devon Levi",
-   "pos": "G",
-   "nhl_team": "EDM",
-   "number": 27,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482221.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4894487.png",
-   "injury": null,
-   "points": 25,
-   "gp": 15,
-   "stats": {
-    "GS": 15,
-    "W": 11,
-    "OTL": 0,
-    "SO": 1,
-    "G": 0
-   },
-   "proj": 58.3,
-   "proj_left": 33.3,
-   "games_left": 24.0,
-   "proj_gp": 39.0,
-   "sources": {
-    "ESPN": null,
-    "NHL.com": null,
-    "CBS": 58.3,
-    "HockeyBangers": null
-   },
-   "age": 24.9
   },
   {
    "nhl_id": 8482109,
@@ -8166,7 +8166,7 @@
    "sources": {
     "ESPN": 70.0,
     "NHL.com": 70.4,
-    "CBS": 71.4,
+    "CBS": 71.5,
     "HockeyBangers": 64.1
    },
    "age": 29.7
