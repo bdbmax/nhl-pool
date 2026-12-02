@@ -6,8 +6,8 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-02T10:57+00:00",
- "as_of": "2026-12-01",
+ "generated": "2026-12-02T17:27+00:00",
+ "as_of": "2026-12-02",
  "season_start": "2026-09-29",
  "season_started": true,
  "games_played": 27.8,
@@ -42,10 +42,10 @@
    "finish_odds": [
     12.2,
     13.2,
-    13.3,
+    13.2,
     12.8,
     11.9,
-    10.6,
+    10.5,
     9.2,
     7.3,
     5.4,
@@ -54,7 +54,7 @@
     0.2
    ],
    "rank_change": 0,
-   "win_change": 1.5
+   "win_change": 0.0
   },
   {
    "id": 11,
@@ -69,7 +69,7 @@
    "win_pct": 9.6,
    "finish_odds": [
     9.6,
-    11.2,
+    11.3,
     12.7,
     12.5,
     12.2,
@@ -81,8 +81,8 @@
     1.3,
     0.2
    ],
-   "rank_change": 1,
-   "win_change": 0.1
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 9,
@@ -93,24 +93,24 @@
    "points": 322,
    "proj_consensus": 845.0,
    "expected_total": 869.0,
-   "expected_finish": 6.95,
+   "expected_finish": 6.94,
    "win_pct": 2.3,
    "finish_odds": [
     2.3,
     3.9,
-    5.6,
+    5.7,
     7.4,
-    9.1,
+    9.2,
     11.1,
-    13.3,
-    15.4,
-    15.7,
+    13.4,
+    15.3,
+    15.6,
     10.6,
     4.5,
     1.0
    ],
-   "rank_change": -1,
-   "win_change": -0.0
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 2,
@@ -119,18 +119,18 @@
    "rank": 4,
    "proj_rank": 6,
    "points": 318,
-   "proj_consensus": 880.0,
+   "proj_consensus": 879.0,
    "expected_total": 906.0,
    "expected_finish": 5.46,
    "win_pct": 7.0,
    "finish_odds": [
     7.0,
-    9.2,
+    9.1,
     10.7,
-    11.9,
+    11.8,
     12.1,
-    12.3,
-    11.6,
+    12.4,
+    11.7,
     10.1,
     8.4,
     4.8,
@@ -138,7 +138,7 @@
     0.2
    ],
    "rank_change": 0,
-   "win_change": -1.4
+   "win_change": -0.0
   },
   {
    "id": 7,
@@ -165,8 +165,8 @@
     0.4,
     0.1
    ],
-   "rank_change": 1,
-   "win_change": 4.7
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 6,
@@ -181,7 +181,7 @@
    "win_pct": 19.6,
    "finish_odds": [
     19.6,
-    16.6,
+    16.7,
     14.5,
     12.0,
     10.0,
@@ -193,8 +193,8 @@
     0.5,
     0.1
    ],
-   "rank_change": -1,
-   "win_change": -1.1
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 3,
@@ -222,7 +222,7 @@
     0.3
    ],
    "rank_change": 0,
-   "win_change": -0.7
+   "win_change": -0.0
   },
   {
    "id": 10,
@@ -250,7 +250,7 @@
     0.6
    ],
    "rank_change": 0,
-   "win_change": -2.9
+   "win_change": -0.0
   },
   {
    "id": 4,
@@ -268,7 +268,7 @@
     5.0,
     6.2,
     7.8,
-    9.2,
+    9.3,
     11.4,
     12.7,
     14.6,
@@ -278,7 +278,7 @@
     0.9
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.0
   },
   {
    "id": 5,
@@ -306,7 +306,7 @@
     9.6
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.0
   },
   {
    "id": 8,
@@ -1129,14 +1129,14 @@
     "SO": 0,
     "G": 0
    },
-   "proj": 40.8,
-   "proj_left": 30.8,
+   "proj": 40.9,
+   "proj_left": 30.9,
    "games_left": 24.0,
    "proj_gp": 35.0,
    "sources": {
     "ESPN": 43.4,
     "NHL.com": null,
-    "CBS": 38.2,
+    "CBS": 38.5,
     "HockeyBangers": null
    },
    "age": 25.5,
@@ -1537,14 +1537,14 @@
     "SO": 2,
     "G": 0
    },
-   "proj": 55.6,
-   "proj_left": 33.6,
+   "proj": 55.2,
+   "proj_left": 33.2,
    "games_left": 22.0,
    "proj_gp": 34.0,
    "sources": {
     "ESPN": 56.3,
     "NHL.com": null,
-    "CBS": 55.0,
+    "CBS": 54.2,
     "HockeyBangers": null
    },
    "age": 31.6,
@@ -1686,8 +1686,8 @@
     "SO": 1,
     "G": 0
    },
-   "proj": 66.3,
-   "proj_left": 42.3,
+   "proj": 66.2,
+   "proj_left": 42.2,
    "games_left": 31.0,
    "proj_gp": 47.0,
    "sources": {
@@ -1915,7 +1915,7 @@
    "sources": {
     "ESPN": 61.4,
     "NHL.com": 70.0,
-    "CBS": 64.1,
+    "CBS": 64.0,
     "HockeyBangers": 61.9
    },
    "age": 32.6,
@@ -2094,14 +2094,14 @@
     "SO": 2,
     "G": 0
    },
-   "proj": 86.8,
-   "proj_left": 51.8,
+   "proj": 86.9,
+   "proj_left": 51.9,
    "games_left": 32.0,
    "proj_gp": 48.0,
    "sources": {
     "ESPN": null,
     "NHL.com": null,
-    "CBS": 86.8,
+    "CBS": 86.9,
     "HockeyBangers": null
    },
    "age": 27.4,
@@ -3548,7 +3548,7 @@
    "sources": {
     "ESPN": 70.7,
     "NHL.com": 76.4,
-    "CBS": 72.8,
+    "CBS": 72.7,
     "HockeyBangers": 73.3
    },
    "age": 30.7,
@@ -3585,7 +3585,7 @@
    "sources": {
     "ESPN": 76.4,
     "NHL.com": 80.5,
-    "CBS": 77.3,
+    "CBS": 77.2,
     "HockeyBangers": 75.6
    },
    "age": 36.5,
@@ -3845,7 +3845,7 @@
    "sources": {
     "ESPN": 70.6,
     "NHL.com": 70.6,
-    "CBS": 69.1,
+    "CBS": 69.0,
     "HockeyBangers": 64.2
    },
    "age": 40.3,
@@ -4210,8 +4210,8 @@
     "GWG": 0,
     "HT": 1
    },
-   "proj": 65.4,
-   "proj_left": 49.4,
+   "proj": 65.5,
+   "proj_left": 49.5,
    "games_left": 52.0,
    "proj_gp": 69.0,
    "sources": {
@@ -5621,14 +5621,14 @@
     "SO": 0,
     "G": 0
    },
-   "proj": 40.6,
-   "proj_left": 31.6,
+   "proj": 40.9,
+   "proj_left": 31.9,
    "games_left": 29.0,
    "proj_gp": 44.0,
    "sources": {
     "ESPN": 41.4,
     "NHL.com": null,
-    "CBS": 39.9,
+    "CBS": 40.4,
     "HockeyBangers": null
    },
    "age": 26.4,
@@ -5777,7 +5777,7 @@
    "sources": {
     "ESPN": 86.2,
     "NHL.com": null,
-    "CBS": 78.4,
+    "CBS": 78.3,
     "HockeyBangers": null
    },
    "age": 32.4,
@@ -6110,7 +6110,7 @@
    "sources": {
     "ESPN": 55.4,
     "NHL.com": 57.8,
-    "CBS": 53.5,
+    "CBS": 53.4,
     "HockeyBangers": 56.7
    },
    "age": 26.1,
@@ -6705,7 +6705,7 @@
    "sources": {
     "ESPN": 82.2,
     "NHL.com": null,
-    "CBS": 72.3,
+    "CBS": 72.2,
     "HockeyBangers": null
    },
    "age": 31.3,
@@ -6964,7 +6964,7 @@
    "sources": {
     "ESPN": 108.7,
     "NHL.com": 111.4,
-    "CBS": 110.1,
+    "CBS": 110.2,
     "HockeyBangers": 111.7
    },
    "age": 27.4,
@@ -7614,14 +7614,14 @@
     "SO": 2,
     "G": 0
    },
-   "proj": 72.1,
-   "proj_left": 43.1,
+   "proj": 72.4,
+   "proj_left": 43.4,
    "games_left": 32.0,
    "proj_gp": 49.0,
    "sources": {
     "ESPN": null,
     "NHL.com": null,
-    "CBS": 72.1,
+    "CBS": 72.4,
     "HockeyBangers": null
    },
    "age": 22.0
@@ -7935,14 +7935,14 @@
     "GWG": 0,
     "HT": 1
    },
-   "proj": 58.5,
-   "proj_left": 33.5,
+   "proj": 59.0,
+   "proj_left": 34.0,
    "games_left": 42.0,
    "proj_gp": 68.0,
    "sources": {
     "ESPN": 55.6,
     "NHL.com": 62.8,
-    "CBS": null,
+    "CBS": 60.5,
     "HockeyBangers": 57.0
    },
    "age": 23.8
@@ -12013,14 +12013,11 @@
    ]
   }
  ],
- "update": "morning",
- "compared_to": "2026-12-01",
- "since": "depuis hier",
+ "update": "evening",
+ "compared_to": "2026-12-02",
+ "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 15 points devant S. Marcoux.",
-  "Wyatt Johnston (F. Fusey) : 5 points de pool hier.",
-  "Les odds de F. Fusey passent de 24,5 % à 29,2 %.",
-  "Zeev Buium (P. Allard) est maintenant blessé."
+  "D. Archambault garde la tête, 15 points devant S. Marcoux."
  ],
  "week": {
   "start": "2026-11-30",
@@ -12035,43 +12032,43 @@
     "total": 28
    },
    "3": {
-    "left": 26,
+    "left": 24,
     "total": 35
    },
    "4": {
-    "left": 25,
+    "left": 24,
     "total": 35
    },
    "5": {
-    "left": 20,
+    "left": 19,
     "total": 29
    },
    "6": {
-    "left": 26,
+    "left": 21,
     "total": 36
    },
    "7": {
-    "left": 22,
+    "left": 21,
     "total": 32
    },
    "8": {
-    "left": 23,
+    "left": 21,
     "total": 32
    },
    "9": {
-    "left": 17,
+    "left": 15,
     "total": 24
    },
    "10": {
-    "left": 16,
+    "left": 13,
     "total": 21
    },
    "11": {
-    "left": 24,
+    "left": 22,
     "total": 34
    },
    "12": {
-    "left": 22,
+    "left": 19,
     "total": 30
    }
   }
@@ -15088,7 +15085,7 @@
     "ppg": 1.114
    },
    "catch_weeks": null,
-   "caught_weeks": 12.7
+   "caught_weeks": 12.6
   },
   "11": {
    "ahead": {
@@ -15103,7 +15100,7 @@
     "left_diff": 9,
     "ppg": 1.13
    },
-   "catch_weeks": 12.7,
+   "catch_weeks": 12.6,
    "caught_weeks": null
   },
   "9": {
