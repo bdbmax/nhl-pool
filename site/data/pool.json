@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-03T02:08+00:00",
+ "generated": "2026-12-03T02:38+00:00",
  "as_of": "2026-12-02",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -42,13 +42,13 @@
    "finish_odds": [
     11.9,
     13.0,
-    13.1,
+    13.0,
     12.3,
-    11.9,
+    12.0,
     10.6,
     9.3,
     7.7,
-    5.7,
+    5.8,
     3.3,
     1.0,
     0.2
@@ -65,16 +65,16 @@
    "points": 322,
    "proj_consensus": 895.0,
    "expected_total": 918.0,
-   "expected_finish": 5.06,
-   "win_pct": 9.5,
+   "expected_finish": 5.07,
+   "win_pct": 9.4,
    "finish_odds": [
-    9.5,
+    9.4,
     11.0,
-    12.4,
     12.3,
-    12.0,
+    12.3,
+    11.9,
     11.5,
-    10.5,
+    10.6,
     8.6,
     7.0,
     3.8,
@@ -82,7 +82,7 @@
     0.2
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.2
   },
   {
    "id": 9,
@@ -91,22 +91,22 @@
    "rank": 3,
    "proj_rank": 8,
    "points": 322,
-   "proj_consensus": 864.0,
-   "expected_total": 886.0,
-   "expected_finish": 6.33,
-   "win_pct": 3.7,
+   "proj_consensus": 865.0,
+   "expected_total": 887.0,
+   "expected_finish": 6.29,
+   "win_pct": 3.8,
    "finish_odds": [
-    3.7,
-    5.8,
-    7.6,
-    9.5,
+    3.8,
+    6.0,
+    7.8,
+    9.6,
     10.8,
-    11.8,
+    11.9,
     13.2,
-    13.9,
-    12.6,
-    7.7,
-    2.9,
+    13.8,
+    12.4,
+    7.5,
+    2.8,
     0.6
    ],
    "rank_change": 0,
@@ -122,9 +122,9 @@
    "proj_consensus": 879.0,
    "expected_total": 906.0,
    "expected_finish": 5.54,
-   "win_pct": 6.9,
+   "win_pct": 6.8,
    "finish_odds": [
-    6.9,
+    6.8,
     8.9,
     10.4,
     11.5,
@@ -138,7 +138,7 @@
     0.2
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.2
   },
   {
    "id": 7,
@@ -149,11 +149,11 @@
    "points": 316,
    "proj_consensus": 943.0,
    "expected_total": 970.0,
-   "expected_finish": 3.34,
-   "win_pct": 28.9,
+   "expected_finish": 3.35,
+   "win_pct": 28.8,
    "finish_odds": [
-    28.9,
-    18.9,
+    28.8,
+    18.8,
     14.2,
     10.5,
     8.6,
@@ -166,7 +166,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": -0.3
+   "win_change": -0.4
   },
   {
    "id": 6,
@@ -183,7 +183,7 @@
     19.3,
     16.4,
     14.2,
-    11.8,
+    11.9,
     9.9,
     8.6,
     7.2,
@@ -213,7 +213,7 @@
     12.0,
     12.2,
     11.3,
-    10.6,
+    10.7,
     9.7,
     8.5,
     6.6,
@@ -261,7 +261,7 @@
    "points": 284,
    "proj_consensus": 834.0,
    "expected_total": 874.0,
-   "expected_finish": 6.81,
+   "expected_finish": 6.82,
    "win_pct": 3.1,
    "finish_odds": [
     3.1,
@@ -272,7 +272,7 @@
     11.2,
     12.5,
     14.6,
-    15.3,
+    15.4,
     10.4,
     4.7,
     0.9
@@ -300,9 +300,9 @@
     3.8,
     5.7,
     9.1,
-    15.0,
+    14.9,
     27.5,
-    23.3,
+    23.4,
     9.7
    ],
    "rank_change": 0,
@@ -326,11 +326,11 @@
     0.5,
     0.7,
     1.3,
-    2.5,
+    2.4,
     4.2,
     8.5,
     19.9,
-    37.8,
+    37.9,
     24.1
    ],
    "rank_change": 0,
@@ -1648,14 +1648,14 @@
     "GWG": 2,
     "HT": 1
    },
-   "proj": 98.2,
-   "proj_left": 64.2,
+   "proj": 98.3,
+   "proj_left": 64.3,
    "games_left": 55.0,
    "proj_gp": 82.0,
    "sources": {
     "ESPN": 96.6,
     "NHL.com": 98.4,
-    "CBS": 100.2,
+    "CBS": 100.3,
     "HockeyBangers": 97.7
    },
    "age": 29.1,
@@ -1915,7 +1915,7 @@
    "sources": {
     "ESPN": 61.4,
     "NHL.com": 70.0,
-    "CBS": 64.0,
+    "CBS": 64.1,
     "HockeyBangers": 61.9
    },
    "age": 32.6,
@@ -2361,7 +2361,7 @@
    "sources": {
     "ESPN": 73.3,
     "NHL.com": 70.7,
-    "CBS": 76.0,
+    "CBS": 75.9,
     "HockeyBangers": 69.4
    },
    "age": 33.6,
@@ -3994,7 +3994,7 @@
    "sources": {
     "ESPN": 152.7,
     "NHL.com": 151.3,
-    "CBS": 160.5,
+    "CBS": 160.6,
     "HockeyBangers": 150.2
    },
    "age": 27.1,
@@ -4106,7 +4106,7 @@
    "sources": {
     "ESPN": 99.6,
     "NHL.com": 96.6,
-    "CBS": 100.5,
+    "CBS": 100.6,
     "HockeyBangers": 98.1
    },
    "age": 35.1,
@@ -4143,7 +4143,7 @@
    "sources": {
     "ESPN": 105.7,
     "NHL.com": 105.7,
-    "CBS": 112.4,
+    "CBS": 112.3,
     "HockeyBangers": 106.7
    },
    "age": 29.4,
@@ -5314,7 +5314,7 @@
    "number": 92,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5080143.png",
-   "injury": "Day-to-day",
+   "injury": null,
    "points": 35,
    "gp": 25,
    "stats": {
@@ -5323,15 +5323,15 @@
     "GWG": 2,
     "HT": 2
    },
-   "proj": 95.0,
-   "proj_left": 60.0,
-   "games_left": 53.0,
-   "proj_gp": 78.0,
+   "proj": 96.2,
+   "proj_left": 61.2,
+   "games_left": 54.0,
+   "proj_gp": 79.0,
    "sources": {
-    "ESPN": 92.6,
-    "NHL.com": 98.3,
-    "CBS": 95.0,
-    "HockeyBangers": 94.4
+    "ESPN": 93.6,
+    "NHL.com": 99.5,
+    "CBS": 96.1,
+    "HockeyBangers": 95.5
    },
    "age": 22.6,
    "manager_id": 9,
@@ -6705,7 +6705,7 @@
    "sources": {
     "ESPN": 82.2,
     "NHL.com": null,
-    "CBS": 72.3,
+    "CBS": 72.2,
     "HockeyBangers": null
    },
    "age": 31.3,
@@ -7217,14 +7217,14 @@
     "GWG": 2,
     "HT": 2
    },
-   "proj": 69.4,
-   "proj_left": 44.4,
+   "proj": 69.5,
+   "proj_left": 44.5,
    "games_left": 51.0,
    "proj_gp": 79.0,
    "sources": {
     "ESPN": 68.8,
     "NHL.com": 71.0,
-    "CBS": 73.2,
+    "CBS": 73.3,
     "HockeyBangers": 64.8
    },
    "age": 30.5,
