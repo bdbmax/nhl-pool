@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-03T02:38+00:00",
+ "generated": "2026-12-03T03:08+00:00",
  "as_of": "2026-12-02",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -7884,6 +7884,38 @@
    "age": 33.1
   },
   {
+   "nhl_id": 8482702,
+   "espn_id": 4874899,
+   "df_id": 34617,
+   "slug": "logan-stankoven",
+   "name": "Logan Stankoven",
+   "pos": "F",
+   "nhl_team": "CAR",
+   "number": 22,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482702.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4874899.png",
+   "injury": null,
+   "points": 25,
+   "gp": 26,
+   "stats": {
+    "G": 11,
+    "A": 13,
+    "GWG": 0,
+    "HT": 1
+   },
+   "proj": 67.0,
+   "proj_left": 42.0,
+   "games_left": 52.0,
+   "proj_gp": 78.0,
+   "sources": {
+    "ESPN": 62.9,
+    "NHL.com": 71.8,
+    "CBS": 68.9,
+    "HockeyBangers": 64.6
+   },
+   "age": 23.8
+  },
+  {
    "nhl_id": 8481601,
    "espn_id": 4565244,
    "df_id": 30654,
@@ -7914,38 +7946,6 @@
     "HockeyBangers": 63.5
    },
    "age": 25.5
-  },
-  {
-   "nhl_id": 8482702,
-   "espn_id": 4874899,
-   "df_id": 34617,
-   "slug": "logan-stankoven",
-   "name": "Logan Stankoven",
-   "pos": "F",
-   "nhl_team": "CAR",
-   "number": 22,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482702.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4874899.png",
-   "injury": "IR",
-   "points": 25,
-   "gp": 26,
-   "stats": {
-    "G": 11,
-    "A": 13,
-    "GWG": 0,
-    "HT": 1
-   },
-   "proj": 59.0,
-   "proj_left": 34.0,
-   "games_left": 42.0,
-   "proj_gp": 68.0,
-   "sources": {
-    "ESPN": 55.6,
-    "NHL.com": 62.8,
-    "CBS": 60.5,
-    "HockeyBangers": 57.0
-   },
-   "age": 23.8
   },
   {
    "nhl_id": 8475311,
