@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-05T00:38+00:00",
+ "generated": "2026-12-05T01:08+00:00",
  "as_of": "2026-12-04",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -66,9 +66,9 @@
    "proj_consensus": 895.0,
    "expected_total": 921.0,
    "expected_finish": 4.89,
-   "win_pct": 9.8,
+   "win_pct": 9.7,
    "finish_odds": [
-    9.8,
+    9.7,
     11.4,
     13.0,
     13.2,
@@ -82,7 +82,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": 0.1
+   "win_change": -0.0
   },
   {
    "id": 7,
@@ -129,7 +129,7 @@
     8.1,
     10.0,
     11.4,
-    12.9,
+    12.8,
     13.5,
     13.8,
     11.8,
@@ -156,7 +156,7 @@
     6.0,
     7.8,
     9.5,
-    10.9,
+    11.0,
     13.0,
     13.6,
     13.7,
@@ -1166,8 +1166,8 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 62.2,
-   "proj_left": 44.2,
+   "proj": 62.1,
+   "proj_left": 44.1,
    "games_left": 46.0,
    "proj_gp": 68.0,
    "sources": {
@@ -1915,7 +1915,7 @@
    "sources": {
     "ESPN": 63.6,
     "NHL.com": 72.0,
-    "CBS": 66.3,
+    "CBS": 66.4,
     "HockeyBangers": 64.1
    },
    "age": 32.7,
@@ -2213,7 +2213,7 @@
    "sources": {
     "ESPN": 118.2,
     "NHL.com": null,
-    "CBS": 107.9,
+    "CBS": 108.0,
     "HockeyBangers": null
    },
    "age": 28.0,
@@ -2621,7 +2621,7 @@
    "sources": {
     "ESPN": 87.1,
     "NHL.com": null,
-    "CBS": 86.1,
+    "CBS": 86.0,
     "HockeyBangers": null
    },
    "age": 30.0,
@@ -3474,7 +3474,7 @@
    "sources": {
     "ESPN": 103.7,
     "NHL.com": 101.0,
-    "CBS": 105.1,
+    "CBS": 105.2,
     "HockeyBangers": 100.9
    },
    "age": 33.7,
@@ -3623,7 +3623,7 @@
    "sources": {
     "ESPN": 76.5,
     "NHL.com": null,
-    "CBS": 75.1,
+    "CBS": 75.2,
     "HockeyBangers": null
    },
    "age": 28.0,
@@ -3653,8 +3653,8 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 63.5,
-   "proj_left": 42.5,
+   "proj": 63.6,
+   "proj_left": 42.6,
    "games_left": 54.0,
    "proj_gp": 80.0,
    "sources": {
@@ -4699,7 +4699,7 @@
    "sources": {
     "ESPN": 82.6,
     "NHL.com": 87.4,
-    "CBS": 84.3,
+    "CBS": 84.2,
     "HockeyBangers": 80.8
    },
    "age": 27.2,
@@ -5702,7 +5702,7 @@
    "sources": {
     "ESPN": 35.7,
     "NHL.com": 39.7,
-    "CBS": 39.1,
+    "CBS": 39.0,
     "HockeyBangers": 37.5
    },
    "age": 30.8,
@@ -5770,14 +5770,14 @@
     "SO": 0,
     "G": 0
    },
-   "proj": 83.9,
-   "proj_left": 56.9,
+   "proj": 84.0,
+   "proj_left": 57.0,
    "games_left": 41.0,
    "proj_gp": 61.0,
    "sources": {
     "ESPN": 88.0,
     "NHL.com": null,
-    "CBS": 79.8,
+    "CBS": 79.9,
     "HockeyBangers": null
    },
    "age": 32.4,
@@ -5888,7 +5888,7 @@
    "sources": {
     "ESPN": 100.1,
     "NHL.com": 100.9,
-    "CBS": 107.1,
+    "CBS": 107.0,
     "HockeyBangers": 100.9
    },
    "age": 29.0,
@@ -6215,8 +6215,8 @@
     "SO": 1,
     "G": 0
    },
-   "proj": 70.9,
-   "proj_left": 43.9,
+   "proj": 70.8,
+   "proj_left": 43.8,
    "games_left": 30.0,
    "proj_gp": 44.0,
    "sources": {
@@ -8038,7 +8038,7 @@
    "sources": {
     "ESPN": 57.2,
     "NHL.com": 63.4,
-    "CBS": 58.7,
+    "CBS": 58.8,
     "HockeyBangers": 62.2
    },
    "age": 24.9
@@ -8393,7 +8393,7 @@
    "sources": {
     "ESPN": null,
     "NHL.com": 52.0,
-    "CBS": 47.6,
+    "CBS": 47.5,
     "HockeyBangers": 46.0
    },
    "age": 25.7
