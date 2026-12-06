@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-06T20:39+00:00",
+ "generated": "2026-12-06T21:09+00:00",
  "as_of": "2026-12-06",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -66,9 +66,9 @@
    "proj_consensus": 895.0,
    "expected_total": 922.0,
    "expected_finish": 4.81,
-   "win_pct": 10.1,
+   "win_pct": 10.0,
    "finish_odds": [
-    10.1,
+    10.0,
     11.8,
     13.3,
     13.4,
@@ -82,7 +82,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": 0.0
+   "win_change": -0.1
   },
   {
    "id": 9,
@@ -102,7 +102,7 @@
     10.9,
     12.2,
     13.0,
-    13.3,
+    13.4,
     12.7,
     9.9,
     5.4,
@@ -184,7 +184,7 @@
     16.0,
     14.6,
     12.0,
-    10.9,
+    10.8,
     9.0,
     7.6,
     5.9,
@@ -1284,7 +1284,7 @@
    "sources": {
     "ESPN": 75.3,
     "NHL.com": 74.1,
-    "CBS": 79.3,
+    "CBS": 79.4,
     "HockeyBangers": 77.1
    },
    "age": 27.9,
@@ -3393,8 +3393,8 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 89.9,
-   "proj_left": 60.9,
+   "proj": 90.0,
+   "proj_left": 61.0,
    "games_left": 52.0,
    "proj_gp": 78.0,
    "sources": {
@@ -4440,7 +4440,7 @@
    "sources": {
     "ESPN": 78.7,
     "NHL.com": null,
-    "CBS": 80.0,
+    "CBS": 80.1,
     "HockeyBangers": null
    },
    "age": 31.6,
@@ -8134,7 +8134,7 @@
    "sources": {
     "ESPN": 56.1,
     "NHL.com": 62.2,
-    "CBS": 57.6,
+    "CBS": 57.7,
     "HockeyBangers": 61.0
    },
    "age": 24.9
