@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-06T02:39+00:00",
+ "generated": "2026-12-06T03:09+00:00",
  "as_of": "2026-12-05",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -8205,6 +8205,39 @@
    "age": 36.6
   },
   {
+   "nhl_id": 8480045,
+   "espn_id": 4233889,
+   "df_id": 4783,
+   "slug": "ukko-pekka-luukkonen",
+   "name": "Ukko-Pekka Luukkonen",
+   "pos": "G",
+   "nhl_team": "BUF",
+   "number": 1,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8480045.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4233889.png",
+   "injury": null,
+   "points": 24,
+   "gp": 17,
+   "stats": {
+    "GS": 16,
+    "W": 9,
+    "OTL": 3,
+    "SO": 1,
+    "G": 0
+   },
+   "proj": 63.3,
+   "proj_left": 39.3,
+   "games_left": 29.0,
+   "proj_gp": 46.0,
+   "sources": {
+    "ESPN": 65.8,
+    "NHL.com": null,
+    "CBS": 60.8,
+    "HockeyBangers": null
+   },
+   "age": 27.7
+  },
+  {
    "nhl_id": 8481596,
    "espn_id": 4565255,
    "df_id": 30117,
@@ -8428,38 +8461,6 @@
     "HockeyBangers": null
    },
    "age": 28.1
-  },
-  {
-   "nhl_id": 8476399,
-   "espn_id": 2563026,
-   "df_id": 2728,
-   "slug": "blake-coleman",
-   "name": "Blake Coleman",
-   "pos": "F",
-   "nhl_team": "MIN",
-   "number": 20,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8476399.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/2563026.png",
-   "injury": null,
-   "points": 23,
-   "gp": 31,
-   "stats": {
-    "G": 12,
-    "A": 8,
-    "GWG": 3,
-    "HT": 0
-   },
-   "proj": 57.7,
-   "proj_left": 34.7,
-   "games_left": 50.0,
-   "proj_gp": 81.0,
-   "sources": {
-    "ESPN": 55.2,
-    "NHL.com": 58.0,
-    "CBS": 62.4,
-    "HockeyBangers": 55.1
-   },
-   "age": 35.0
   }
  ],
  "nhl_teams": [
