@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-06T23:57+00:00",
+ "generated": "2026-12-07T00:09+00:00",
  "as_of": "2026-12-06",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -92,25 +92,25 @@
    "proj_rank": 6,
    "points": 344,
    "proj_consensus": 879.0,
-   "expected_total": 895.0,
-   "expected_finish": 5.92,
-   "win_pct": 4.5,
+   "expected_total": 894.0,
+   "expected_finish": 5.94,
+   "win_pct": 4.4,
    "finish_odds": [
-    4.5,
+    4.4,
     6.9,
-    8.8,
+    8.7,
     10.7,
     12.1,
     13.0,
-    13.2,
+    13.3,
     12.9,
-    10.2,
-    5.5,
-    1.7,
+    10.3,
+    5.6,
+    1.8,
     0.3
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.2
   },
   {
    "id": 6,
@@ -121,7 +121,7 @@
    "points": 338,
    "proj_consensus": 927.0,
    "expected_total": 946.0,
-   "expected_finish": 4.02,
+   "expected_finish": 4.01,
    "win_pct": 18.7,
    "finish_odds": [
     18.7,
@@ -149,7 +149,7 @@
    "points": 335,
    "proj_consensus": 866.0,
    "expected_total": 889.0,
-   "expected_finish": 6.18,
+   "expected_finish": 6.17,
    "win_pct": 4.0,
    "finish_odds": [
     4.0,
@@ -161,7 +161,7 @@
     13.5,
     13.3,
     12.0,
-    6.8,
+    6.7,
     2.3,
     0.4
    ],
@@ -181,7 +181,7 @@
    "win_pct": 26.3,
    "finish_odds": [
     26.3,
-    19.1,
+    19.2,
     14.5,
     11.3,
     9.1,
@@ -234,10 +234,10 @@
    "proj_consensus": 872.0,
    "expected_total": 893.0,
    "expected_finish": 6.02,
-   "win_pct": 5.0,
+   "win_pct": 5.1,
    "finish_odds": [
-    5.0,
-    7.2,
+    5.1,
+    7.1,
     8.6,
     9.9,
     11.5,
@@ -250,7 +250,7 @@
     0.4
    ],
    "rank_change": 0,
-   "win_change": -0.0
+   "win_change": 0.1
   },
   {
    "id": 4,
@@ -274,7 +274,7 @@
     15.8,
     18.4,
     12.4,
-    5.9,
+    5.8,
     1.1
    ],
    "rank_change": 0,
@@ -916,7 +916,7 @@
     "CBS": 79.8,
     "HockeyBangers": 76.6
    },
-   "age": 29.7,
+   "age": 29.8,
    "manager_id": 1,
    "round": 15,
    "overall": 169,
@@ -2104,7 +2104,7 @@
     "CBS": 83.8,
     "HockeyBangers": null
    },
-   "age": 27.4,
+   "age": 27.5,
    "manager_id": 3,
    "round": 15,
    "overall": 171,
@@ -3403,7 +3403,7 @@
     "CBS": 92.8,
     "HockeyBangers": 88.7
    },
-   "age": 26.6,
+   "age": 26.7,
    "manager_id": 6,
    "round": 2,
    "overall": 19,
@@ -4814,7 +4814,7 @@
     "CBS": 49.7,
     "HockeyBangers": 56.1
    },
-   "age": 22.1,
+   "age": 22.2,
    "manager_id": 8,
    "round": 8,
    "overall": 89,
@@ -4851,7 +4851,7 @@
     "CBS": 53.7,
     "HockeyBangers": 53.1
    },
-   "age": 29.8,
+   "age": 29.9,
    "manager_id": 8,
    "round": 9,
    "overall": 104,
@@ -5037,7 +5037,7 @@
     "CBS": 56.1,
     "HockeyBangers": null
    },
-   "age": 28.4,
+   "age": 28.5,
    "manager_id": 8,
    "round": 14,
    "overall": 161,
@@ -5259,7 +5259,7 @@
     "CBS": 74.1,
     "HockeyBangers": 72.6
    },
-   "age": 28.4,
+   "age": 28.5,
    "manager_id": 9,
    "round": 4,
    "overall": 40,
@@ -5277,7 +5277,7 @@
    "number": 93,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484984.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5216860.png",
-   "injury": "Out",
+   "injury": "IR",
    "points": 2,
    "gp": 5,
    "stats": {
@@ -5286,15 +5286,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 36.5,
-   "proj_left": 34.5,
-   "games_left": 43.0,
-   "proj_gp": 48.0,
+   "proj": 30.9,
+   "proj_left": 28.9,
+   "games_left": 36.0,
+   "proj_gp": 41.0,
    "sources": {
-    "ESPN": 33.0,
-    "NHL.com": 43.1,
-    "CBS": 33.0,
-    "HockeyBangers": 37.1
+    "ESPN": 27.9,
+    "NHL.com": 36.4,
+    "CBS": 27.9,
+    "HockeyBangers": 31.3
    },
    "age": 21.0,
    "manager_id": 9,
@@ -6225,7 +6225,7 @@
     "CBS": 66.5,
     "HockeyBangers": null
    },
-   "age": 33.5,
+   "age": 33.6,
    "manager_id": 10,
    "round": 14,
    "overall": 159,
@@ -6745,7 +6745,7 @@
     "CBS": 68.5,
     "HockeyBangers": 68.2
    },
-   "age": 25.4,
+   "age": 25.5,
    "manager_id": 11,
    "round": 12,
    "overall": 134,
@@ -6893,7 +6893,7 @@
     "CBS": null,
     "HockeyBangers": 45.5
    },
-   "age": 22.4,
+   "age": 22.5,
    "manager_id": 11,
    "round": 16,
    "overall": 182,
@@ -7450,7 +7450,7 @@
     "CBS": 76.6,
     "HockeyBangers": null
    },
-   "age": 33.3,
+   "age": 33.4,
    "manager_id": 12,
    "round": 15,
    "overall": 180,
@@ -12201,7 +12201,7 @@
   "D. Archambault garde la tête, 28 points devant S. Marcoux.",
   "J. Gobeil gagne 2 rangs, du 6e au 4e.",
   "Sidney Crosby (P. Fiset) : 3 points de pool depuis ce matin.",
-  "Ivan Demidov (B. Belanger) est maintenant absent."
+  "Ivan Demidov (B. Belanger) est maintenant blessé."
  ],
  "week": {
   "start": "2026-11-30",
