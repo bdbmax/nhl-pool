@@ -6,8 +6,8 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-08T10:38+00:00",
- "as_of": "2026-12-07",
+ "generated": "2026-12-08T17:08+00:00",
+ "as_of": "2026-12-08",
  "season_start": "2026-09-29",
  "season_started": true,
  "games_played": 30.3,
@@ -54,7 +54,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": 0.4
+   "win_change": 0.0
   },
   {
    "id": 11,
@@ -82,7 +82,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": 0.8
+   "win_change": -0.0
   },
   {
    "id": 2,
@@ -109,8 +109,8 @@
     1.3,
     0.1
    ],
-   "rank_change": 2,
-   "win_change": 2.3
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 9,
@@ -130,15 +130,15 @@
     9.7,
     11.3,
     12.8,
-    13.8,
+    13.9,
     13.8,
     11.8,
     6.7,
     2.2,
     0.4
    ],
-   "rank_change": -1,
-   "win_change": 0.1
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 6,
@@ -165,8 +165,8 @@
     0.5,
     0.1
    ],
-   "rank_change": -1,
-   "win_change": -0.7
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 7,
@@ -194,7 +194,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": -0.6
+   "win_change": 0.0
   },
   {
    "id": 3,
@@ -210,11 +210,11 @@
    "finish_odds": [
     8.6,
     10.2,
-    11.1,
+    11.0,
     11.8,
     12.4,
     11.6,
-    11.1,
+    11.0,
     10.1,
     7.4,
     4.0,
@@ -222,7 +222,7 @@
     0.3
    ],
    "rank_change": 0,
-   "win_change": -1.5
+   "win_change": 0.0
   },
   {
    "id": 10,
@@ -250,7 +250,7 @@
     0.5
    ],
    "rank_change": 0,
-   "win_change": -0.4
+   "win_change": 0.0
   },
   {
    "id": 4,
@@ -274,11 +274,11 @@
     15.4,
     19.9,
     15.2,
-    7.6,
+    7.5,
     1.5
    ],
    "rank_change": 0,
-   "win_change": -0.3
+   "win_change": -0.0
   },
   {
    "id": 5,
@@ -300,13 +300,13 @@
     3.6,
     5.8,
     9.6,
-    15.9,
+    16.0,
     28.2,
     22.7,
     8.8
    ],
    "rank_change": 0,
-   "win_change": 0.0
+   "win_change": 0.1
   },
   {
    "id": 8,
@@ -330,7 +330,7 @@
     4.3,
     8.8,
     20.1,
-    38.3,
+    38.4,
     23.2
    ],
    "rank_change": 0,
@@ -359,7 +359,7 @@
     2.9,
     8.0,
     21.9,
-    64.9
+    65.0
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -1834,8 +1834,8 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 86.8,
-   "proj_left": 53.8,
+   "proj": 86.7,
+   "proj_left": 53.7,
    "games_left": 54.0,
    "proj_gp": 84.0,
    "sources": {
@@ -3718,7 +3718,7 @@
    "number": 95,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475171.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5488.png",
-   "injury": null,
+   "injury": "Day-to-day",
    "points": 3,
    "gp": 30,
    "stats": {
@@ -3727,15 +3727,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 20.0,
-   "proj_left": 17.0,
-   "games_left": 51.0,
-   "proj_gp": 81.0,
+   "proj": 19.7,
+   "proj_left": 16.7,
+   "games_left": 50.0,
+   "proj_gp": 80.0,
    "sources": {
-    "ESPN": 20.0,
-    "NHL.com": 18.6,
-    "CBS": 21.4,
-    "HockeyBangers": 20.1
+    "ESPN": 19.7,
+    "NHL.com": 18.3,
+    "CBS": 21.0,
+    "HockeyBangers": 19.8
    },
    "age": 35.4,
    "manager_id": 6,
@@ -7477,14 +7477,14 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 33.7,
-   "proj_left": 23.7,
+   "proj": 32.9,
+   "proj_left": 22.9,
    "games_left": 37.0,
    "proj_gp": 56.0,
    "sources": {
     "ESPN": 33.6,
     "NHL.com": 34.0,
-    "CBS": 36.2,
+    "CBS": null,
     "HockeyBangers": 31.0
    },
    "age": 35.6,
@@ -7523,7 +7523,7 @@
    "sources": {
     "ESPN": 83.8,
     "NHL.com": 84.6,
-    "CBS": 89.6,
+    "CBS": 89.5,
     "HockeyBangers": 82.1
    },
    "age": 34.8
@@ -8295,7 +8295,7 @@
    "sources": {
     "ESPN": 71.7,
     "NHL.com": null,
-    "CBS": 63.0,
+    "CBS": 63.1,
     "HockeyBangers": null
    },
    "age": 36.6
@@ -12353,65 +12353,62 @@
    ]
   }
  ],
- "update": "morning",
- "compared_to": "2026-12-07",
- "since": "depuis hier",
+ "update": "evening",
+ "compared_to": "2026-12-08",
+ "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 24 points devant S. Marcoux.",
-  "M. Bélanger gagne 2 rangs, du 5e au 3e.",
-  "Nico Hischier (M. Bélanger) : 5 points de pool hier.",
-  "Les odds de M. Bélanger passent de 4,5 % à 6,8 %."
+  "D. Archambault garde la tête, 24 points devant S. Marcoux."
  ],
  "week": {
   "start": "2026-12-07",
   "end": "2026-12-13",
   "managers": {
    "1": {
-    "left": 30,
+    "left": 22,
     "total": 31
    },
    "2": {
-    "left": 23,
+    "left": 18,
     "total": 27
    },
    "3": {
-    "left": 27,
+    "left": 22,
     "total": 29
    },
    "4": {
-    "left": 24,
+    "left": 17,
     "total": 26
    },
    "5": {
-    "left": 25,
+    "left": 19,
     "total": 29
    },
    "6": {
-    "left": 30,
+    "left": 21,
     "total": 30
    },
    "7": {
-    "left": 26,
+    "left": 20,
     "total": 28
    },
    "8": {
-    "left": 34,
+    "left": 25,
     "total": 35
    },
    "9": {
-    "left": 31,
+    "left": 24,
     "total": 31
    },
    "10": {
-    "left": 23,
+    "left": 19,
     "total": 26
    },
    "11": {
-    "left": 32,
+    "left": 26,
     "total": 35
    },
    "12": {
-    "left": 22,
+    "left": 18,
     "total": 23
    }
   }
@@ -16381,7 +16378,7 @@
     "ppg": 1.033
    },
    "catch_weeks": null,
-   "caught_weeks": 9.9
+   "caught_weeks": 9.8
   },
   "5": {
    "ahead": {
@@ -16396,7 +16393,7 @@
     "left_diff": 1,
     "ppg": 0.882
    },
-   "catch_weeks": 9.9,
+   "catch_weeks": 9.8,
    "caught_weeks": null
   },
   "8": {
