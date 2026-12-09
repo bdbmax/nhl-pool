@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-08T23:38+00:00",
+ "generated": "2026-12-09T00:08+00:00",
  "as_of": "2026-12-08",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -70,7 +70,7 @@
    "finish_odds": [
     10.3,
     11.9,
-    13.2,
+    13.3,
     13.1,
     12.4,
     11.8,
@@ -98,7 +98,7 @@
    "finish_odds": [
     8.1,
     10.0,
-    11.5,
+    11.6,
     12.5,
     12.6,
     12.5,
@@ -125,12 +125,12 @@
    "win_pct": 3.6,
    "finish_odds": [
     3.6,
-    5.8,
-    7.6,
+    5.9,
+    7.7,
     9.6,
     11.0,
     12.8,
-    13.8,
+    13.7,
     13.9,
     12.1,
     7.2,
@@ -181,7 +181,7 @@
    "win_pct": 25.1,
    "finish_odds": [
     25.1,
-    18.2,
+    18.1,
     14.5,
     11.4,
     9.6,
@@ -215,7 +215,7 @@
     12.4,
     11.7,
     10.9,
-    10.2,
+    10.3,
     7.7,
     4.4,
     1.5,
@@ -238,7 +238,7 @@
    "finish_odds": [
     4.8,
     7.0,
-    8.1,
+    8.0,
     9.7,
     11.2,
     12.0,
@@ -269,8 +269,8 @@
     3.5,
     5.0,
     6.2,
-    9.0,
-    11.7,
+    9.1,
+    11.6,
     15.4,
     19.9,
     16.2,
@@ -294,7 +294,7 @@
    "finish_odds": [
     0.3,
     0.8,
-    1.1,
+    1.2,
     2.0,
     3.0,
     4.3,
@@ -581,7 +581,7 @@
     "CBS": 49.6,
     "HockeyBangers": 47.6
    },
-   "age": 31.3,
+   "age": 31.4,
    "manager_id": 1,
    "round": 6,
    "overall": 72,
@@ -727,7 +727,7 @@
    "sources": {
     "ESPN": 70.6,
     "NHL.com": 75.9,
-    "CBS": 69.3,
+    "CBS": 69.4,
     "HockeyBangers": 70.4
    },
    "age": 30.1,
@@ -1955,7 +1955,7 @@
     "CBS": 64.4,
     "HockeyBangers": 58.8
    },
-   "age": 24.8,
+   "age": 24.9,
    "manager_id": 3,
    "round": 11,
    "overall": 123,
@@ -2213,7 +2213,7 @@
    "sources": {
     "ESPN": 119.6,
     "NHL.com": null,
-    "CBS": 108.9,
+    "CBS": 109.0,
     "HockeyBangers": null
    },
    "age": 28.0,
@@ -2512,7 +2512,7 @@
     "CBS": 78.9,
     "HockeyBangers": 71.8
    },
-   "age": 35.1,
+   "age": 35.2,
    "manager_id": 4,
    "round": 10,
    "overall": 117,
@@ -4349,7 +4349,7 @@
    "number": 94,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8485406.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5291941.png",
-   "injury": "Out",
+   "injury": "IR",
    "points": 12,
    "gp": 32,
    "stats": {
@@ -4358,15 +4358,15 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 32.3,
-   "proj_left": 20.3,
-   "games_left": 28.0,
-   "proj_gp": 60.0,
+   "proj": 27.2,
+   "proj_left": 15.2,
+   "games_left": 21.0,
+   "proj_gp": 53.0,
    "sources": {
     "ESPN": null,
-    "NHL.com": 39.3,
-    "CBS": 27.7,
-    "HockeyBangers": 29.9
+    "NHL.com": 32.5,
+    "CBS": 23.7,
+    "HockeyBangers": 25.4
    },
    "age": 20.1,
    "manager_id": 7,
@@ -5370,7 +5370,7 @@
     "CBS": 83.1,
     "HockeyBangers": 84.8
    },
-   "age": 21.9,
+   "age": 22.0,
    "manager_id": 9,
    "round": 7,
    "overall": 81,
@@ -5397,14 +5397,14 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 59.4,
-   "proj_left": 38.4,
+   "proj": 59.5,
+   "proj_left": 38.5,
    "games_left": 53.0,
    "proj_gp": 80.0,
    "sources": {
     "ESPN": 55.8,
     "NHL.com": 64.7,
-    "CBS": 57.2,
+    "CBS": 57.3,
     "HockeyBangers": 60.0
    },
    "age": 23.8,
@@ -7655,7 +7655,7 @@
     "CBS": 81.9,
     "HockeyBangers": 78.2
    },
-   "age": 23.3
+   "age": 23.4
   },
   {
    "nhl_id": 8484170,
@@ -7721,7 +7721,7 @@
     "CBS": 66.9,
     "HockeyBangers": null
    },
-   "age": 24.9
+   "age": 25.0
   },
   {
    "nhl_id": 8481617,
@@ -8262,7 +8262,7 @@
    "sources": {
     "ESPN": 44.1,
     "NHL.com": 57.4,
-    "CBS": 50.5,
+    "CBS": 50.6,
     "HockeyBangers": 46.1
    },
    "age": 19.2
@@ -12359,7 +12359,7 @@
  "headline": [
   "D. Archambault garde la tête, 24 points devant S. Marcoux.",
   "Oliver Ekman-Larsson (J. Gobeil) est maintenant blessé.",
-  "Porter Martone (F. Fusey) est maintenant absent.",
+  "Porter Martone (F. Fusey) est maintenant blessé.",
   "Mika Zibanejad (M. Gosselin) est maintenant blessé."
  ],
  "week": {
