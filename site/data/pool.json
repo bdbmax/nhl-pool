@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-10T19:08+00:00",
+ "generated": "2026-12-10T19:56+00:00",
  "as_of": "2026-12-10",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -74,10 +74,10 @@
     12.9,
     12.5,
     12.1,
-    10.6,
+    10.5,
     8.3,
     5.7,
-    2.8,
+    2.7,
     0.6,
     0.1
    ],
@@ -93,7 +93,7 @@
    "points": 360,
    "proj_consensus": 899.0,
    "expected_total": 919.0,
-   "expected_finish": 5.13,
+   "expected_finish": 5.12,
    "win_pct": 8.2,
    "finish_odds": [
     8.2,
@@ -125,7 +125,7 @@
    "win_pct": 17.5,
    "finish_odds": [
     17.5,
-    15.6,
+    15.7,
     14.1,
     12.5,
     10.9,
@@ -157,11 +157,11 @@
     6.8,
     8.8,
     10.6,
-    12.3,
-    14.3,
+    12.4,
+    14.4,
     15.4,
     13.1,
-    7.8,
+    7.7,
     2.1,
     0.5
    ],
@@ -217,7 +217,7 @@
     10.5,
     9.0,
     6.8,
-    3.4,
+    3.3,
     1.0,
     0.2
    ],
@@ -233,7 +233,7 @@
    "points": 330,
    "proj_consensus": 874.0,
    "expected_total": 896.0,
-   "expected_finish": 6.07,
+   "expected_finish": 6.06,
    "win_pct": 4.9,
    "finish_odds": [
     4.9,
@@ -245,7 +245,7 @@
     13.0,
     13.1,
     11.2,
-    6.8,
+    6.7,
     2.3,
     0.4
    ],
@@ -261,7 +261,7 @@
    "points": 322,
    "proj_consensus": 825.0,
    "expected_total": 859.0,
-   "expected_finish": 7.6,
+   "expected_finish": 7.59,
    "win_pct": 1.5,
    "finish_odds": [
     1.5,
@@ -271,9 +271,9 @@
     6.5,
     9.1,
     12.2,
-    16.1,
-    20.7,
-    15.2,
+    16.2,
+    20.8,
+    15.1,
     6.1,
     1.2
    ],
@@ -287,23 +287,23 @@
    "rank": 10,
    "proj_rank": 10,
    "points": 288,
-   "proj_consensus": 790.0,
-   "expected_total": 810.0,
-   "expected_finish": 9.32,
+   "proj_consensus": 788.0,
+   "expected_total": 809.0,
+   "expected_finish": 9.35,
    "win_pct": 0.2,
    "finish_odds": [
     0.2,
-    0.6,
+    0.5,
     0.9,
     1.6,
     2.3,
-    3.7,
-    6.0,
-    9.8,
+    3.6,
+    5.9,
+    9.7,
     16.5,
-    30.8,
-    20.0,
-    7.6
+    31.0,
+    20.2,
+    7.7
    ],
    "rank_change": 0,
    "win_change": 0.0
@@ -327,11 +327,11 @@
     0.4,
     0.7,
     1.4,
-    2.8,
+    2.9,
     6.6,
-    17.4,
-    40.9,
-    29.4
+    17.6,
+    40.7,
+    29.3
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -345,7 +345,7 @@
    "points": 258,
    "proj_consensus": 707.0,
    "expected_total": 727.0,
-   "expected_finish": 11.37,
+   "expected_finish": 11.36,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
@@ -357,9 +357,9 @@
     0.6,
     1.3,
     3.0,
-    8.7,
-    25.5,
-    60.5
+    8.8,
+    25.4,
+    60.4
    ],
    "rank_change": 0,
    "win_change": 0.0
@@ -2827,7 +2827,7 @@
    "number": 41,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475809.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5622.png",
-   "injury": "Day-to-day",
+   "injury": "Out",
    "points": 18,
    "gp": 10,
    "stats": {
@@ -2837,14 +2837,14 @@
     "SO": 2,
     "G": 0
    },
-   "proj": 49.6,
-   "proj_left": 31.6,
-   "games_left": 20.0,
-   "proj_gp": 30.0,
+   "proj": 48.4,
+   "proj_left": 30.4,
+   "games_left": 19.0,
+   "proj_gp": 29.0,
    "sources": {
-    "ESPN": 53.2,
+    "ESPN": 51.8,
     "NHL.com": null,
-    "CBS": 46.0,
+    "CBS": 44.9,
     "HockeyBangers": null
    },
    "age": 34.3,
@@ -12447,7 +12447,8 @@
  "compared_to": "2026-12-10",
  "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 31 points devant S. Marcoux."
+  "D. Archambault garde la tête, 31 points devant S. Marcoux.",
+  "Scott Wedgewood (L. Girard) est maintenant absent."
  ],
  "week": {
   "start": "2026-12-07",
@@ -12470,8 +12471,8 @@
     "total": 26
    },
    "5": {
-    "left": 14,
-    "total": 32
+    "left": 13,
+    "total": 29
    },
    "6": {
     "left": 11,
