@@ -6,8 +6,8 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-12T10:38+00:00",
- "as_of": "2026-12-11",
+ "generated": "2026-12-12T17:08+00:00",
+ "as_of": "2026-12-12",
  "season_start": "2026-09-29",
  "season_started": true,
  "games_played": 32.1,
@@ -54,7 +54,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.3
+   "win_change": -0.1
   },
   {
    "id": 11,
@@ -82,7 +82,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.9
+   "win_change": 0.0
   },
   {
    "id": 2,
@@ -110,7 +110,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 0.9
+   "win_change": 0.0
   },
   {
    "id": 6,
@@ -125,9 +125,9 @@
    "win_pct": 14.7,
    "finish_odds": [
     14.7,
-    15.2,
+    15.1,
     14.5,
-    13.5,
+    13.4,
     12.0,
     10.1,
     8.3,
@@ -138,7 +138,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": -1.1
+   "win_change": -0.0
   },
   {
    "id": 7,
@@ -165,8 +165,8 @@
     0.1,
     0.0
    ],
-   "rank_change": 1,
-   "win_change": 1.4
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 9,
@@ -193,8 +193,8 @@
     2.0,
     0.4
    ],
-   "rank_change": -1,
-   "win_change": -0.3
+   "rank_change": 0,
+   "win_change": -0.0
   },
   {
    "id": 3,
@@ -222,7 +222,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": 0.4
+   "win_change": -0.0
   },
   {
    "id": 10,
@@ -250,7 +250,7 @@
     0.8
    ],
    "rank_change": 0,
-   "win_change": -0.2
+   "win_change": -0.0
   },
   {
    "id": 4,
@@ -297,7 +297,7 @@
     0.7,
     1.2,
     2.0,
-    3.4,
+    3.5,
     5.6,
     9.7,
     16.8,
@@ -362,7 +362,7 @@
     60.1
    ],
    "rank_change": 0,
-   "win_change": 0.0
+   "win_change": -0.0
   }
  ],
  "players": [
@@ -1129,8 +1129,8 @@
     "SO": 0,
     "G": 0
    },
-   "proj": 35.7,
-   "proj_left": 25.7,
+   "proj": 35.6,
+   "proj_left": 25.6,
    "games_left": 21.0,
    "proj_gp": 33.0,
    "sources": {
@@ -1730,7 +1730,7 @@
    "sources": {
     "ESPN": 79.9,
     "NHL.com": 82.3,
-    "CBS": 76.9,
+    "CBS": 76.8,
     "HockeyBangers": 76.4
    },
    "age": 36.9,
@@ -2094,14 +2094,14 @@
     "SO": 3,
     "G": 0
    },
-   "proj": 88.1,
-   "proj_left": 48.1,
+   "proj": 88.2,
+   "proj_left": 48.2,
    "games_left": 29.0,
    "proj_gp": 47.0,
    "sources": {
     "ESPN": null,
     "NHL.com": null,
-    "CBS": 88.1,
+    "CBS": 88.2,
     "HockeyBangers": null
    },
    "age": 27.5,
@@ -2992,7 +2992,7 @@
    "sources": {
     "ESPN": 41.2,
     "NHL.com": 38.4,
-    "CBS": 41.7,
+    "CBS": 41.8,
     "HockeyBangers": 38.9
    },
    "age": 34.5,
@@ -3029,7 +3029,7 @@
    "sources": {
     "ESPN": 73.1,
     "NHL.com": 76.2,
-    "CBS": 77.8,
+    "CBS": 77.9,
     "HockeyBangers": 73.9
    },
    "age": 26.7,
@@ -5360,8 +5360,8 @@
     "GWG": 1,
     "HT": 0
    },
-   "proj": 80.2,
-   "proj_left": 49.2,
+   "proj": 80.3,
+   "proj_left": 49.3,
    "games_left": 46.0,
    "proj_gp": 74.0,
    "sources": {
@@ -8262,7 +8262,7 @@
    "sources": {
     "ESPN": null,
     "NHL.com": null,
-    "CBS": 51.4,
+    "CBS": 51.5,
     "HockeyBangers": 44.4
    },
    "age": 22.9
@@ -12532,63 +12532,62 @@
    ]
   }
  ],
- "update": "morning",
- "compared_to": "2026-12-11",
- "since": "depuis hier",
+ "update": "evening",
+ "compared_to": "2026-12-12",
+ "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 24 points devant S. Marcoux.",
-  "Adam Fox (M. Bélanger) : 3 points de pool hier."
+  "D. Archambault garde la tête, 24 points devant S. Marcoux."
  ],
  "week": {
   "start": "2026-12-07",
   "end": "2026-12-13",
   "managers": {
    "1": {
-    "left": 9,
+    "left": 1,
     "total": 31
    },
    "2": {
-    "left": 10,
+    "left": 1,
     "total": 31
    },
    "3": {
-    "left": 9,
+    "left": 2,
     "total": 29
    },
    "4": {
-    "left": 6,
+    "left": 1,
     "total": 26
    },
    "5": {
-    "left": 12,
+    "left": 4,
     "total": 29
    },
    "6": {
-    "left": 11,
+    "left": 1,
     "total": 30
    },
    "7": {
-    "left": 11,
+    "left": 2,
     "total": 30
    },
    "8": {
-    "left": 12,
+    "left": 6,
     "total": 31
    },
    "9": {
-    "left": 13,
+    "left": 3,
     "total": 31
    },
    "10": {
-    "left": 9,
+    "left": 2,
     "total": 22
    },
    "11": {
-    "left": 14,
+    "left": 4,
     "total": 35
    },
    "12": {
-    "left": 9,
+    "left": 1,
     "total": 26
    }
   }
@@ -16758,7 +16757,7 @@
     "ppg": 1.203
    },
    "catch_weeks": null,
-   "caught_weeks": 6.1
+   "caught_weeks": 6.0
   },
   "2": {
    "ahead": {
@@ -16773,7 +16772,7 @@
     "left_diff": -4,
     "ppg": 1.109
    },
-   "catch_weeks": 6.1,
+   "catch_weeks": 6.0,
    "caught_weeks": null
   },
   "6": {
@@ -16838,7 +16837,7 @@
     "ppg": 1.133
    },
    "catch_weeks": null,
-   "caught_weeks": 13.3
+   "caught_weeks": 13.2
   },
   "10": {
    "ahead": {
@@ -16853,7 +16852,7 @@
     "left_diff": 9,
     "ppg": 0.974
    },
-   "catch_weeks": 13.3,
+   "catch_weeks": 13.2,
    "caught_weeks": null
   },
   "4": {
