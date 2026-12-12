@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-12T19:38+00:00",
+ "generated": "2026-12-12T20:08+00:00",
  "as_of": "2026-12-12",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -213,7 +213,7 @@
     12.3,
     12.9,
     13.3,
-    12.5,
+    12.6,
     11.1,
     8.6,
     5.9,
@@ -241,7 +241,7 @@
     5.4,
     7.1,
     9.1,
-    12.0,
+    12.1,
     14.7,
     15.8,
     15.4,
@@ -269,7 +269,7 @@
     3.7,
     5.1,
     7.0,
-    10.3,
+    10.2,
     13.7,
     17.3,
     19.4,
@@ -353,7 +353,7 @@
     0.0,
     0.0,
     0.1,
-    0.3,
+    0.2,
     0.6,
     1.4,
     3.2,
@@ -1804,7 +1804,7 @@
    "sources": {
     "ESPN": 71.8,
     "NHL.com": 74.7,
-    "CBS": 75.2,
+    "CBS": 75.3,
     "HockeyBangers": 73.3
    },
    "age": 30.2,
@@ -3029,7 +3029,7 @@
    "sources": {
     "ESPN": 73.1,
     "NHL.com": 76.2,
-    "CBS": 77.8,
+    "CBS": 77.9,
     "HockeyBangers": 73.9
    },
    "age": 26.7,
@@ -4811,7 +4811,7 @@
    "sources": {
     "ESPN": 53.1,
     "NHL.com": 56.4,
-    "CBS": 51.8,
+    "CBS": 51.9,
     "HockeyBangers": 57.0
    },
    "age": 22.2,
@@ -5404,7 +5404,7 @@
    "sources": {
     "ESPN": 53.6,
     "NHL.com": 62.0,
-    "CBS": 54.9,
+    "CBS": 55.0,
     "HockeyBangers": 57.5
    },
    "age": 23.8,
@@ -6630,7 +6630,7 @@
    "sources": {
     "ESPN": 80.2,
     "NHL.com": 80.7,
-    "CBS": 81.6,
+    "CBS": 81.5,
     "HockeyBangers": 78.4
    },
    "age": 28.4,
@@ -7150,7 +7150,7 @@
    "sources": {
     "ESPN": 57.2,
     "NHL.com": 55.7,
-    "CBS": 57.2,
+    "CBS": 57.3,
     "HockeyBangers": 58.2
    },
    "age": 28.1,
@@ -8076,6 +8076,38 @@
    "age": 36.2
   },
   {
+   "nhl_id": 8476881,
+   "espn_id": 2976844,
+   "df_id": 2125,
+   "slug": "tomas-hertl",
+   "name": "Tomas Hertl",
+   "pos": "F",
+   "nhl_team": "VGK",
+   "number": 48,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8476881.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/2976844.png",
+   "injury": null,
+   "points": 27,
+   "gp": 33,
+   "stats": {
+    "G": 12,
+    "A": 13,
+    "GWG": 2,
+    "HT": 0
+   },
+   "proj": 67.0,
+   "proj_left": 40.0,
+   "games_left": 49.0,
+   "proj_gp": 82.0,
+   "sources": {
+    "ESPN": 66.0,
+    "NHL.com": 67.4,
+    "CBS": 68.3,
+    "HockeyBangers": 66.2
+   },
+   "age": 33.1
+  },
+  {
    "nhl_id": 8481601,
    "espn_id": 4565244,
    "df_id": 30654,
@@ -8106,38 +8138,6 @@
     "HockeyBangers": 61.1
    },
    "age": 25.6
-  },
-  {
-   "nhl_id": 8476881,
-   "espn_id": 2976844,
-   "df_id": 2125,
-   "slug": "tomas-hertl",
-   "name": "Tomas Hertl",
-   "pos": "F",
-   "nhl_team": "VGK",
-   "number": 48,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8476881.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/2976844.png",
-   "injury": "IR",
-   "points": 27,
-   "gp": 33,
-   "stats": {
-    "G": 12,
-    "A": 13,
-    "GWG": 2,
-    "HT": 0
-   },
-   "proj": 58.8,
-   "proj_left": 31.8,
-   "games_left": 39.0,
-   "proj_gp": 72.0,
-   "sources": {
-    "ESPN": 58.0,
-    "NHL.com": 59.1,
-    "CBS": 59.8,
-    "HockeyBangers": 58.2
-   },
-   "age": 33.1
   },
   {
    "nhl_id": 8481596,
