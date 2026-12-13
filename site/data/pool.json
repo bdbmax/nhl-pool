@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-13T02:38+00:00",
+ "generated": "2026-12-13T03:16+00:00",
  "as_of": "2026-12-12",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -50,7 +50,7 @@
     3.3,
     1.8,
     0.7,
-    0.1,
+    0.2,
     0.0
    ],
    "rank_change": 0,
@@ -98,9 +98,9 @@
    "finish_odds": [
     10.8,
     13.2,
-    14.5,
+    14.4,
     14.6,
-    13.9,
+    13.8,
     12.3,
     9.1,
     6.2,
@@ -129,12 +129,12 @@
     14.6,
     14.4,
     12.4,
-    10.8,
+    10.7,
     8.4,
     5.9,
     3.6,
     1.5,
-    0.3,
+    0.4,
     0.1
    ],
    "rank_change": 0,
@@ -159,7 +159,7 @@
     8.3,
     5.8,
     3.8,
-    2.5,
+    2.6,
     1.3,
     0.5,
     0.1,
@@ -177,7 +177,7 @@
    "points": 362,
    "proj_consensus": 850.0,
    "expected_total": 865.0,
-   "expected_finish": 7.18,
+   "expected_finish": 7.19,
    "win_pct": 1.0,
    "finish_odds": [
     1.0,
@@ -186,12 +186,12 @@
     6.4,
     8.6,
     12.2,
-    15.5,
-    18.3,
-    16.8,
+    15.4,
+    18.2,
+    16.7,
     10.5,
-    3.5,
-    0.7
+    3.7,
+    0.8
    ],
    "rank_change": 0,
    "win_change": -1.2
@@ -205,7 +205,7 @@
    "points": 353,
    "proj_consensus": 896.0,
    "expected_total": 918.0,
-   "expected_finish": 5.0,
+   "expected_finish": 5.01,
    "win_pct": 8.4,
    "finish_odds": [
     8.4,
@@ -214,10 +214,10 @@
     12.9,
     13.5,
     12.9,
-    11.1,
+    11.0,
     8.6,
-    5.9,
-    2.7,
+    5.8,
+    2.8,
     0.9,
     0.1
    ],
@@ -233,7 +233,7 @@
    "points": 338,
    "proj_consensus": 839.0,
    "expected_total": 860.0,
-   "expected_finish": 7.36,
+   "expected_finish": 7.38,
    "win_pct": 1.2,
    "finish_odds": [
     1.2,
@@ -242,12 +242,12 @@
     5.7,
     8.0,
     10.6,
-    14.9,
-    16.8,
-    17.0,
-    13.0,
-    5.0,
-    1.2
+    14.8,
+    16.7,
+    16.9,
+    12.9,
+    5.2,
+    1.5
    ],
    "rank_change": 0,
    "win_change": -0.8
@@ -261,7 +261,7 @@
    "points": 333,
    "proj_consensus": 826.0,
    "expected_total": 859.0,
-   "expected_finish": 7.41,
+   "expected_finish": 7.43,
    "win_pct": 1.4,
    "finish_odds": [
     1.4,
@@ -270,12 +270,12 @@
     5.3,
     7.3,
     11.0,
-    14.0,
-    17.2,
-    18.5,
-    13.0,
-    5.0,
-    1.1
+    13.9,
+    17.1,
+    18.3,
+    12.9,
+    5.3,
+    1.2
    ],
    "rank_change": 0,
    "win_change": 0.1
@@ -289,7 +289,7 @@
    "points": 297,
    "proj_consensus": 791.0,
    "expected_total": 808.0,
-   "expected_finish": 9.26,
+   "expected_finish": 9.28,
    "win_pct": 0.2,
    "finish_odds": [
     0.2,
@@ -299,11 +299,11 @@
     2.6,
     4.1,
     6.8,
-    10.6,
-    17.7,
-    29.0,
-    18.7,
-    7.6
+    10.5,
+    17.5,
+    28.1,
+    19.1,
+    8.4
    ],
    "rank_change": 0,
    "win_change": 0.1
@@ -317,7 +317,7 @@
    "points": 280,
    "proj_consensus": 732.0,
    "expected_total": 753.0,
-   "expected_finish": 10.84,
+   "expected_finish": 10.88,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
@@ -327,11 +327,11 @@
     0.4,
     0.5,
     1.4,
-    2.9,
-    6.4,
-    16.0,
-    38.8,
-    33.4
+    2.8,
+    6.3,
+    15.5,
+    36.3,
+    36.6
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -343,23 +343,23 @@
    "rank": 12,
    "proj_rank": 12,
    "points": 267,
-   "proj_consensus": 713.0,
-   "expected_total": 732.0,
-   "expected_finish": 11.26,
+   "proj_consensus": 722.0,
+   "expected_total": 739.0,
+   "expected_finish": 11.14,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
     0.0,
-    0.0,
+    0.1,
     0.1,
     0.2,
-    0.3,
-    0.8,
-    1.8,
-    3.8,
-    10.1,
-    27.0,
-    55.8
+    0.5,
+    1.1,
+    2.2,
+    4.6,
+    11.8,
+    28.2,
+    51.1
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -7134,7 +7134,7 @@
    "number": 40,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480012.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4233566.png",
-   "injury": "IR",
+   "injury": null,
    "points": 23,
    "gp": 24,
    "stats": {
@@ -7143,15 +7143,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 57.1,
-   "proj_left": 34.1,
-   "games_left": 40.0,
-   "proj_gp": 64.0,
+   "proj": 65.6,
+   "proj_left": 42.6,
+   "games_left": 50.0,
+   "proj_gp": 74.0,
    "sources": {
-    "ESPN": 57.2,
-    "NHL.com": 55.7,
-    "CBS": 57.3,
-    "HockeyBangers": 58.2
+    "ESPN": 65.8,
+    "NHL.com": 63.9,
+    "CBS": 65.8,
+    "HockeyBangers": 67.1
    },
    "age": 28.1,
    "manager_id": 12,
@@ -12591,7 +12591,7 @@
    },
    "12": {
     "left": 2,
-    "total": 29
+    "total": 32
    }
   }
  },
