@@ -64,3 +64,27 @@ def test_game_rows_allow_the_same_player_in_different_games(monkeypatch, tmp_pat
     })
 
     assert nhl_api.goalie_games_to_date(20262027, "2026-11-20").to_dict("records") == [first, second]
+
+
+@pytest.mark.parametrize(("fetch_report", "start", "fact"), [
+    (nhl_api.skaters_to_date, "2026-09-01", []),
+    (nhl_api.hat_tricks_to_date, "2026-09-01", ["goals>=3"]),
+    (nhl_api.skater_games_on, "2026-12-17", []),
+])
+def test_daily_reports_use_the_nhl_date_and_sort_format(monkeypatch, tmp_path, fetch_report, start, fact):
+    monkeypatch.setattr(http, "RAW", tmp_path)
+
+    def fetch(url):
+        query = parse_qs(urlsplit(url).query)
+        assert query["cayenneExp"] == [
+            f'gameDate<="2026-12-17 23:59:59" and gameDate>="{start}" and gameTypeId=2',
+        ]
+        assert query.get("factCayenneExp", []) == fact
+        fields = ("playerId",) if fetch_report == nhl_api.skaters_to_date else ("gameId", "playerId")
+        assert query["sort"] == [json.dumps(
+            [{"property": field, "direction": "ASC"} for field in fields], separators=(",", ":"),
+        )]
+        return SimpleNamespace(json=lambda: {"data": [], "total": 0})
+
+    monkeypatch.setattr(nhl_api, "_get", fetch)
+    assert fetch_report(20262027, "2026-12-17").empty

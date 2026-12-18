@@ -20,17 +20,19 @@ def _page(slug: str, refresh: bool) -> dict:
 
 
 def team_slugs(refresh: bool = False) -> list[dict]:
-    return _page("edmonton-oilers", refresh)["sortedTeams"]
+    page = _page("edmonton-oilers", refresh)
+    return page.get("nhlTeams") or page["sortedTeams"]
 
 
 def lines(refresh: bool = False) -> pd.DataFrame:
     rows = []
     for t in team_slugs(refresh):
         c = _page(t["slug"], refresh)["combinations"]
+        team = t.get("shortName") or c["teamAbbreviation"]
         for p in c["players"]:
             rows.append(
                 {
-                    "team": t["shortName"],
+                    "team": team,
                     "name": p["name"],
                     "group": p["groupIdentifier"],
                     "slot": p["positionIdentifier"],

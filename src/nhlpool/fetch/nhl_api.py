@@ -1,5 +1,6 @@
 """NHL public APIs: api.nhle.com/stats/rest (season tables) and api-web.nhle.com."""
 import json
+from datetime import date, timedelta
 from urllib.parse import urlencode
 
 import pandas as pd
@@ -117,16 +118,30 @@ def playoffs(kind: str, season: int) -> pd.DataFrame:
 
 # --- Season to date (the daily job). Always re-downloaded: these change every night. ---
 
-def _game_report(kind: str, filters: str, cache_name: str, aggregate: bool = False) -> pd.DataFrame:
+def _game_report(kind: str, season: int, as_of: str, cache_name: str, *,
+                 aggregate: bool = False, same_day: bool = False, min_goals: int | None = None) -> pd.DataFrame:
     """Fetch a complete report before replacing the cached copy."""
+    # The NHL stats site selects game reports by date range. The API rejects
+    # mixing dates and season IDs, so bound the dates to one NHL season.
+    season_start = date(season // 10000, 9, 1)
+    season_end = date(season // 10000 + 1, 9, 1) - timedelta(days=1)
+    cutoff = date.fromisoformat(as_of)
+    start = max(season_start, cutoff) if same_day else season_start
+    end = min(season_end, cutoff)
+    if start > end:
+        return pd.DataFrame()
+
     key_fields = ("playerId",) if aggregate else ("gameId", "playerId")
     params = {
         "isAggregate": str(aggregate).lower(),
         "isGame": "true",
-        "cayenneExp": filters,
+        "cayenneExp": f'gameDate<="{end} 23:59:59" and gameDate>="{start}" and gameTypeId=2',
         "limit": 100,  # the API caps responses at 100 rows, including requests for limit=-1
-        "sort": json.dumps([{"property": field, "direction": "ASC"} for field in key_fields]),
+        "sort": json.dumps([{"property": field, "direction": "ASC"} for field in key_fields],
+                           separators=(",", ":")),
     }
+    if min_goals is not None:
+        params["factCayenneExp"] = f"goals>={min_goals}"
 
     def download() -> str:
         rows, seen = [], set()
@@ -153,19 +168,18 @@ def _game_report(kind: str, filters: str, cache_name: str, aggregate: bool = Fal
 
 
 def skaters_to_date(season: int, as_of: str) -> pd.DataFrame:
-    return _game_report("skater", f'seasonId={season} and gameTypeId=2 and gameDate<="{as_of}"',
+    return _game_report("skater", season, as_of,
                         f"skater_summary_{season}_{as_of}", aggregate=True)
 
 
 def goalies_to_date(season: int, as_of: str) -> pd.DataFrame:
-    return _game_report("goalie", f'seasonId={season} and gameTypeId=2 and gameDate<="{as_of}"',
+    return _game_report("goalie", season, as_of,
                         f"goalie_summary_{season}_{as_of}", aggregate=True)
 
 
 def hat_tricks_to_date(season: int, as_of: str) -> pd.DataFrame:
     """Every skater game with 3+ goals up to `as_of` (one row per game)."""
-    filters = f'seasonId={season} and gameTypeId=2 and goals>=3 and gameDate<="{as_of}"'
-    return _game_report("skater", filters, f"hat_tricks_{season}_{as_of}")
+    return _game_report("skater", season, as_of, f"hat_tricks_{season}_{as_of}", min_goals=3)
 
 
 def schedule(team: str, season: int, refresh: bool = True) -> list[dict]:
@@ -176,11 +190,10 @@ def schedule(team: str, season: int, refresh: bool = True) -> list[dict]:
 
 def goalie_games_to_date(season: int, as_of: str) -> pd.DataFrame:
     """Every goalie appearance up to `as_of`, with the team he played for (about 2,800 rows a season)."""
-    return _game_report("goalie", f'seasonId={season} and gameTypeId=2 and gameDate<="{as_of}"',
+    return _game_report("goalie", season, as_of,
                         f"goalie_games_{season}_{as_of}")
 
 
 def skater_games_on(season: int, day: str) -> pd.DataFrame:
     """Every skater line of one day's games, with the game id (the evening update keeps finished games only)."""
-    return _game_report("skater", f'seasonId={season} and gameTypeId=2 and gameDate="{day}"',
-                        f"skater_games_{season}_{day}")
+    return _game_report("skater", season, day, f"skater_games_{season}_{day}", same_day=True)

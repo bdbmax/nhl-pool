@@ -112,7 +112,7 @@ jobs:
         run: uv run python -m nhlpool.daily ${{ needs.gate.outputs.mode == 'evening' && '--evening' || '' }}
 
       - name: Tests
-        run: uv run pytest -q tests/test_site_ids.py tests/test_scoring.py tests/test_daily.py tests/test_gate.py tests/test_nhl_api.py
+        run: uv run pytest -q tests/test_site_ids.py tests/test_scoring.py tests/test_daily.py tests/test_gate.py tests/test_nhl_api.py tests/test_dailyfaceoff.py
 
       - name: Build the site
         working-directory: site
