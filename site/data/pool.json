@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-21T00:09+00:00",
+ "generated": "2026-12-21T00:39+00:00",
  "as_of": "2026-12-20",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -100,7 +100,7 @@
     16.8,
     15.5,
     14.5,
-    12.3,
+    12.2,
     10.7,
     7.0,
     4.5,
@@ -128,7 +128,7 @@
     21.2,
     14.6,
     11.3,
-    8.2,
+    8.3,
     5.6,
     3.4,
     2.1,
@@ -183,7 +183,7 @@
     13.9,
     14.8,
     15.0,
-    14.2,
+    14.3,
     13.3,
     11.3,
     8.3,
@@ -270,7 +270,7 @@
     2.6,
     4.3,
     6.5,
-    11.0,
+    10.9,
     17.4,
     26.4,
     20.2,
@@ -467,7 +467,7 @@
    "sources": {
     "ESPN": 98.4,
     "NHL.com": 99.1,
-    "CBS": 103.4,
+    "CBS": 103.3,
     "HockeyBangers": 101.2
    },
    "age": 29.6,
@@ -839,7 +839,7 @@
    "sources": {
     "ESPN": 39.3,
     "NHL.com": null,
-    "CBS": 33.0,
+    "CBS": 33.1,
     "HockeyBangers": null
    },
    "age": 38.3,
@@ -1686,8 +1686,8 @@
     "SO": 2,
     "G": 0
    },
-   "proj": 78.6,
-   "proj_left": 40.6,
+   "proj": 78.7,
+   "proj_left": 40.7,
    "games_left": 28.0,
    "proj_gp": 50.0,
    "sources": {
@@ -2651,14 +2651,14 @@
     "GWG": 2,
     "HT": 0
    },
-   "proj": 60.8,
-   "proj_left": 29.8,
+   "proj": 60.7,
+   "proj_left": 29.7,
    "games_left": 33.0,
    "proj_gp": 68.0,
    "sources": {
     "ESPN": 59.7,
     "NHL.com": 62.9,
-    "CBS": 61.0,
+    "CBS": 60.9,
     "HockeyBangers": 59.5
    },
    "age": 31.7,
@@ -3177,7 +3177,7 @@
    "sources": {
     "ESPN": 46.6,
     "NHL.com": 47.6,
-    "CBS": 50.4,
+    "CBS": 50.5,
     "HockeyBangers": 46.7
    },
    "age": 30.6,
@@ -3511,7 +3511,7 @@
    "sources": {
     "ESPN": 77.1,
     "NHL.com": 80.4,
-    "CBS": 82.9,
+    "CBS": 82.8,
     "HockeyBangers": 76.0
    },
    "age": 31.1,
@@ -4224,7 +4224,7 @@
    "manager_id": 7,
    "round": 8,
    "overall": 90,
-   "counts": false,
+   "counts": true,
    "vs_round": -6.1
   },
   {
@@ -4409,7 +4409,7 @@
    "manager_id": 7,
    "round": 13,
    "overall": 151,
-   "counts": true,
+   "counts": false,
    "vs_round": -0.5
   },
   {
@@ -6549,8 +6549,8 @@
     "SO": 0,
     "G": 0
    },
-   "proj": 55.7,
-   "proj_left": 33.7,
+   "proj": 55.6,
+   "proj_left": 33.6,
    "games_left": 26.0,
    "proj_gp": 45.0,
    "sources": {
@@ -7517,8 +7517,8 @@
     "SO": 3,
     "G": 0
    },
-   "proj": 86.4,
-   "proj_left": 44.4,
+   "proj": 86.3,
+   "proj_left": 44.3,
    "games_left": 30.0,
    "proj_gp": 57.0,
    "sources": {
@@ -12980,9 +12980,9 @@
    "left_vs_avg": 0
   },
   "7": {
-   "gp": 348,
+   "gp": 346,
    "points": 409,
-   "ppg": 1.175,
+   "ppg": 1.182,
    "left": 529,
    "left_vs_avg": 1
   },
@@ -16827,10 +16827,10 @@
     "manager_id": 7,
     "gap": 1,
     "left_diff": -1,
-    "ppg": 1.175
+    "ppg": 1.182
    },
    "catch_weeks": null,
-   "caught_weeks": 0.4
+   "caught_weeks": 0.3
   },
   "7": {
    "ahead": {
@@ -16845,7 +16845,7 @@
     "left_diff": -1,
     "ppg": 1.154
    },
-   "catch_weeks": 0.4,
+   "catch_weeks": 0.3,
    "caught_weeks": null
   },
   "2": {
@@ -16853,7 +16853,7 @@
     "manager_id": 7,
     "gap": 5,
     "left_diff": 1,
-    "ppg": 1.175
+    "ppg": 1.182
    },
    "behind": {
     "manager_id": 3,
