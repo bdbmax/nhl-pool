@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-22T21:09+00:00",
+ "generated": "2026-12-22T21:39+00:00",
  "as_of": "2026-12-22",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -188,7 +188,7 @@
     9.8,
     7.1,
     4.6,
-    2.2,
+    2.1,
     0.5,
     0.1,
     0.0
@@ -215,7 +215,7 @@
     11.9,
     14.9,
     18.6,
-    17.1,
+    17.2,
     10.7,
     4.2,
     0.7,
@@ -239,15 +239,15 @@
     1.2,
     2.7,
     4.2,
-    5.7,
+    5.8,
     8.6,
     11.9,
     16.6,
-    20.7,
+    20.8,
     16.7,
     8.9,
-    2.2,
-    0.4
+    2.1,
+    0.3
    ],
    "rank_change": 0,
    "win_change": 0.2
@@ -261,7 +261,7 @@
    "points": 358,
    "proj_consensus": 806.0,
    "expected_total": 827.0,
-   "expected_finish": 8.42,
+   "expected_finish": 8.41,
    "win_pct": 0.3,
    "finish_odds": [
     0.3,
@@ -272,10 +272,10 @@
     6.0,
     9.7,
     17.3,
-    28.8,
-    20.9,
-    7.2,
-    1.6
+    28.9,
+    21.1,
+    6.9,
+    1.5
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -289,7 +289,7 @@
    "points": 333,
    "proj_consensus": 778.0,
    "expected_total": 793.0,
-   "expected_finish": 9.57,
+   "expected_finish": 9.56,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
@@ -299,11 +299,11 @@
     1.3,
     2.2,
     4.5,
-    9.1,
-    20.4,
-    36.3,
-    18.6,
-    6.4
+    9.2,
+    20.5,
+    36.9,
+    18.1,
+    6.2
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -316,22 +316,22 @@
    "proj_rank": 11,
    "points": 313,
    "proj_consensus": 729.0,
-   "expected_total": 739.0,
-   "expected_finish": 11.0,
+   "expected_total": 737.0,
+   "expected_finish": 11.04,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
     0.0,
     0.0,
-    0.1,
+    0.0,
     0.1,
     0.2,
-    0.6,
-    1.5,
-    5.3,
-    15.6,
-    41.5,
-    35.2
+    0.5,
+    1.3,
+    5.0,
+    14.9,
+    41.4,
+    36.5
    ],
    "rank_change": 0,
    "win_change": 0.0
@@ -345,7 +345,7 @@
    "points": 299,
    "proj_consensus": 708.0,
    "expected_total": 722.0,
-   "expected_finish": 11.34,
+   "expected_finish": 11.33,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
@@ -357,9 +357,9 @@
     0.4,
     1.1,
     3.1,
-    9.7,
-    29.2,
-    56.3
+    9.8,
+    30.1,
+    55.4
    ],
    "rank_change": 0,
    "win_change": 0.0
@@ -4795,7 +4795,7 @@
    "number": 19,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8484166.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5136617.png",
-   "injury": null,
+   "injury": "IR",
    "points": 20,
    "gp": 35,
    "stats": {
@@ -4804,15 +4804,15 @@
     "GWG": 2,
     "HT": 0
    },
-   "proj": 54.2,
-   "proj_left": 34.2,
-   "games_left": 49.0,
-   "proj_gp": 84.0,
+   "proj": 47.2,
+   "proj_left": 27.2,
+   "games_left": 39.0,
+   "proj_gp": 74.0,
    "sources": {
-    "ESPN": 53.0,
-    "NHL.com": 55.7,
-    "CBS": 51.7,
-    "HockeyBangers": 56.2
+    "ESPN": 46.3,
+    "NHL.com": 48.4,
+    "CBS": 45.2,
+    "HockeyBangers": 48.8
    },
    "age": 22.2,
    "manager_id": 8,
@@ -13042,7 +13042,8 @@
  "compared_to": "2026-12-22",
  "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 24 points devant S. Marcoux."
+  "D. Archambault garde la tête, 24 points devant S. Marcoux.",
+  "Adam Fantilli (M. Gosselin) est maintenant blessé."
  ],
  "week": {
   "start": "2026-12-21",
