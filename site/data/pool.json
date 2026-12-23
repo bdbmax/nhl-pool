@@ -6,8 +6,8 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-23T10:38+00:00",
- "as_of": "2026-12-22",
+ "generated": "2026-12-23T17:08+00:00",
+ "as_of": "2026-12-23",
  "season_start": "2026-09-29",
  "season_started": true,
  "games_played": 37.5,
@@ -54,7 +54,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -3.2
+   "win_change": -0.0
   },
   {
    "id": 11,
@@ -82,7 +82,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -1.6
+   "win_change": 0.0
   },
   {
    "id": 7,
@@ -110,7 +110,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 1.7
+   "win_change": 0.0
   },
   {
    "id": 6,
@@ -138,7 +138,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 3.0
+   "win_change": 0.0
   },
   {
    "id": 3,
@@ -165,8 +165,8 @@
     0.0,
     0.0
    ],
-   "rank_change": 1,
-   "win_change": 2.6
+   "rank_change": 0,
+   "win_change": 0.0
   },
   {
    "id": 2,
@@ -193,8 +193,8 @@
     0.2,
     0.0
    ],
-   "rank_change": -1,
-   "win_change": -1.8
+   "rank_change": 0,
+   "win_change": -0.0
   },
   {
    "id": 9,
@@ -222,7 +222,7 @@
     0.1
    ],
    "rank_change": 0,
-   "win_change": -0.4
+   "win_change": -0.0
   },
   {
    "id": 10,
@@ -250,7 +250,7 @@
     0.3
    ],
    "rank_change": 0,
-   "win_change": 0.1
+   "win_change": 0.0
   },
   {
    "id": 4,
@@ -278,7 +278,7 @@
     1.3
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.0
   },
   {
    "id": 5,
@@ -13084,14 +13084,11 @@
    ]
   }
  ],
- "update": "morning",
- "compared_to": "2026-12-22",
- "since": "depuis hier",
+ "update": "evening",
+ "compared_to": "2026-12-23",
+ "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 25 points devant S. Marcoux.",
-  "Adrian Kempe (P. Allard) : 6 points de pool hier.",
-  "Les odds de D. Archambault passent de 18,8 % à 15,6 %.",
-  "Rasmus Andersson (P. Fiset) est maintenant blessé."
+  "D. Archambault garde la tête, 25 points devant S. Marcoux."
  ],
  "week": {
   "start": "2026-12-21",
@@ -16470,7 +16467,7 @@
     "ppg": 1.144
    },
    "catch_weeks": 1.0,
-   "caught_weeks": 2.1
+   "caught_weeks": 2.0
   },
   "2": {
    "ahead": {
@@ -16485,7 +16482,7 @@
     "left_diff": 7,
     "ppg": 1.085
    },
-   "catch_weeks": 2.1,
+   "catch_weeks": 2.0,
    "caught_weeks": null
   },
   "9": {
