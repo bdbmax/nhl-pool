@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-25T06:38+00:00",
+ "generated": "2026-12-25T10:38+00:00",
  "as_of": "2026-12-24",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -12237,6 +12237,51 @@
     "11": 3.36,
     "12": 0.0
    }
+  },
+  {
+   "date": "2026-12-25",
+   "ranks": {
+    "1": 1,
+    "2": 6,
+    "3": 5,
+    "4": 9,
+    "5": 10,
+    "6": 4,
+    "7": 3,
+    "8": 11,
+    "9": 7,
+    "10": 8,
+    "11": 2,
+    "12": 12
+   },
+   "points": {
+    "1": 459,
+    "2": 420,
+    "3": 422,
+    "4": 366,
+    "5": 341,
+    "6": 423,
+    "7": 426,
+    "8": 319,
+    "9": 410,
+    "10": 374,
+    "11": 435,
+    "12": 302
+   },
+   "win": {
+    "1": 15.6,
+    "2": 8.45,
+    "3": 19.48,
+    "4": 0.24,
+    "5": 0.03,
+    "6": 15.46,
+    "7": 34.61,
+    "8": 0.0,
+    "9": 1.7,
+    "10": 1.05,
+    "11": 3.38,
+    "12": 0.0
+   }
   }
  ],
  "awards": [
@@ -13129,9 +13174,9 @@
    ]
   }
  ],
- "update": "evening",
+ "update": "morning",
  "compared_to": "2026-12-24",
- "since": "depuis hier matin",
+ "since": "depuis hier",
  "headline": [
   "D. Archambault garde la tête, 24 points devant S. Marcoux."
  ],
@@ -13293,80 +13338,80 @@
   }
  },
  "hot_cold": {
-  "from": "2026-12-15",
-  "to": "2026-12-24",
+  "from": "2026-12-18",
+  "to": "2026-12-25",
   "hot": [
    {
     "nhl_id": 8485366,
-    "points": 14,
-    "games": 5,
-    "expected": 6.3,
-    "diff": 7.7
-   },
-   {
-    "nhl_id": 8474578,
-    "points": 10,
-    "games": 4,
-    "expected": 4.2,
-    "diff": 5.8
+    "points": 11,
+    "games": 3,
+    "expected": 3.8,
+    "diff": 7.2
    },
    {
     "nhl_id": 8484145,
     "points": 9,
-    "games": 4,
-    "expected": 3.9,
-    "diff": 5.1
-   },
-   {
-    "nhl_id": 8480839,
-    "points": 9,
-    "games": 4,
-    "expected": 5.0,
-    "diff": 4.0
+    "games": 3,
+    "expected": 3.0,
+    "diff": 6.0
    },
    {
     "nhl_id": 8477960,
-    "points": 9,
-    "games": 5,
-    "expected": 5.1,
-    "diff": 3.9
+    "points": 8,
+    "games": 3,
+    "expected": 3.0,
+    "diff": 5.0
+   },
+   {
+    "nhl_id": 8474578,
+    "points": 7,
+    "games": 2,
+    "expected": 2.1,
+    "diff": 4.9
+   },
+   {
+    "nhl_id": 8478550,
+    "points": 8,
+    "games": 3,
+    "expected": 3.8,
+    "diff": 4.2
    }
   ],
   "cold": [
    {
-    "nhl_id": 8481559,
-    "points": 3,
-    "games": 5,
-    "expected": 7.4,
-    "diff": -4.4
-   },
-   {
-    "nhl_id": 8479979,
-    "points": 2,
-    "games": 3,
-    "expected": 6.0,
-    "diff": -4.0
-   },
-   {
-    "nhl_id": 8479407,
-    "points": 1,
-    "games": 5,
-    "expected": 4.8,
-    "diff": -3.8
-   },
-   {
-    "nhl_id": 8479318,
-    "points": 2,
-    "games": 5,
-    "expected": 5.7,
-    "diff": -3.7
-   },
-   {
-    "nhl_id": 8486067,
+    "nhl_id": 8476945,
     "points": 0,
-    "games": 5,
-    "expected": 3.5,
-    "diff": -3.5
+    "games": 2,
+    "expected": 2.6,
+    "diff": -2.6
+   },
+   {
+    "nhl_id": 8480893,
+    "points": 0,
+    "games": 3,
+    "expected": 2.6,
+    "diff": -2.6
+   },
+   {
+    "nhl_id": 8480280,
+    "points": 0,
+    "games": 2,
+    "expected": 2.5,
+    "diff": -2.5
+   },
+   {
+    "nhl_id": 8480039,
+    "points": 0,
+    "games": 2,
+    "expected": 2.4,
+    "diff": -2.4
+   },
+   {
+    "nhl_id": 8479323,
+    "points": 1,
+    "games": 3,
+    "expected": 3.3,
+    "diff": -2.3
    }
   ]
  },
@@ -13384,7 +13429,7 @@
    "2026-12-07",
    "2026-12-14",
    "2026-12-21",
-   "2026-12-24"
+   "2026-12-25"
   ],
   "points": {
    "8478402": [
@@ -16376,18 +16421,18 @@
    "podium": [
     {
      "manager_id": 1,
-     "value": 34,
-     "mornings": 80
+     "value": 35,
+     "mornings": 81
     },
     {
      "manager_id": 7,
      "value": 27,
-     "mornings": 80
+     "mornings": 81
     },
     {
      "manager_id": 2,
      "value": 11,
-     "mornings": 80
+     "mornings": 81
     }
    ]
   },
