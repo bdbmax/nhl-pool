@@ -6,11 +6,11 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-28T03:08+00:00",
+ "generated": "2026-12-28T03:38+00:00",
  "as_of": "2026-12-27",
  "season_start": "2026-09-29",
  "season_started": true,
- "games_played": 38.4,
+ "games_played": 38.6,
  "season_games": 84,
  "real_weight_games": 40,
  "rules": {
@@ -35,15 +35,15 @@
    "rank": 1,
    "proj_rank": 3,
    "points": 471,
-   "proj_consensus": 937.0,
-   "expected_total": 945.0,
+   "proj_consensus": 935.0,
+   "expected_total": 942.0,
    "expected_finish": 3.39,
-   "win_pct": 18.3,
+   "win_pct": 18.0,
    "finish_odds": [
-    18.3,
-    20.4,
-    19.2,
-    16.0,
+    18.0,
+    20.3,
+    19.5,
+    15.9,
     11.3,
     7.2,
     4.6,
@@ -54,7 +54,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 0.6
+   "win_change": 0.3
   },
   {
    "id": 11,
@@ -63,26 +63,26 @@
    "rank": 2,
    "proj_rank": 6,
    "points": 442,
-   "proj_consensus": 872.0,
-   "expected_total": 888.0,
-   "expected_finish": 5.71,
-   "win_pct": 2.6,
+   "proj_consensus": 869.0,
+   "expected_total": 886.0,
+   "expected_finish": 5.72,
+   "win_pct": 2.5,
    "finish_odds": [
-    2.6,
+    2.5,
     5.1,
     8.3,
+    12.6,
+    15.9,
+    18.0,
+    16.4,
     12.3,
-    15.8,
-    18.2,
-    16.6,
-    12.1,
     6.6,
     2.2,
     0.2,
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.3
+   "win_change": -0.4
   },
   {
    "id": 3,
@@ -91,82 +91,82 @@
    "rank": 3,
    "proj_rank": 2,
    "points": 436,
-   "proj_consensus": 944.0,
-   "expected_total": 955.0,
-   "expected_finish": 3.08,
-   "win_pct": 25.1,
+   "proj_consensus": 940.0,
+   "expected_total": 951.0,
+   "expected_finish": 3.12,
+   "win_pct": 23.9,
    "finish_odds": [
-    25.1,
+    23.9,
     21.9,
-    17.5,
-    13.7,
-    9.2,
-    6.4,
-    3.6,
-    1.8,
+    17.9,
+    14.0,
+    9.4,
+    6.7,
+    3.5,
+    1.9,
     0.7,
     0.1,
     0.0,
     0.0
    ],
    "rank_change": 0,
-   "win_change": 0.8
-  },
-  {
-   "id": 6,
-   "name": "J. Gobeil",
-   "slot": 6,
-   "rank": 4,
-   "proj_rank": 4,
-   "points": 431,
-   "proj_consensus": 918.0,
-   "expected_total": 927.0,
-   "expected_finish": 4.08,
-   "win_pct": 11.7,
-   "finish_odds": [
-    11.7,
-    15.1,
-    16.7,
-    16.4,
-    14.6,
-    11.2,
-    7.5,
-    4.4,
-    1.9,
-    0.5,
-    0.0,
-    0.0
-   ],
-   "rank_change": 1,
-   "win_change": -1.0
+   "win_change": -0.4
   },
   {
    "id": 7,
    "name": "F. Fusey",
    "slot": 7,
-   "rank": 5,
+   "rank": 4,
    "proj_rank": 1,
-   "points": 430,
-   "proj_consensus": 951.0,
-   "expected_total": 968.0,
-   "expected_finish": 2.71,
-   "win_pct": 33.6,
+   "points": 432,
+   "proj_consensus": 952.0,
+   "expected_total": 969.0,
+   "expected_finish": 2.6,
+   "win_pct": 36.0,
    "finish_odds": [
-    33.6,
-    22.9,
-    15.7,
-    10.9,
-    7.7,
-    4.7,
-    2.5,
-    1.4,
-    0.4,
+    36.0,
+    23.2,
+    15.2,
+    10.4,
+    7.1,
+    4.0,
+    2.3,
+    1.2,
+    0.3,
     0.1,
     0.0,
     0.0
    ],
-   "rank_change": -1,
-   "win_change": 0.5
+   "rank_change": 0,
+   "win_change": 2.9
+  },
+  {
+   "id": 6,
+   "name": "J. Gobeil",
+   "slot": 6,
+   "rank": 5,
+   "proj_rank": 4,
+   "points": 431,
+   "proj_consensus": 917.0,
+   "expected_total": 926.0,
+   "expected_finish": 4.06,
+   "win_pct": 11.7,
+   "finish_odds": [
+    11.7,
+    15.3,
+    16.9,
+    16.6,
+    14.5,
+    11.0,
+    7.2,
+    4.3,
+    1.9,
+    0.5,
+    0.0,
+    0.0
+   ],
+   "rank_change": 0,
+   "win_change": -1.0
   },
   {
    "id": 2,
@@ -175,26 +175,26 @@
    "rank": 6,
    "proj_rank": 5,
    "points": 421,
-   "proj_consensus": 895.0,
-   "expected_total": 908.0,
-   "expected_finish": 4.88,
-   "win_pct": 6.7,
+   "proj_consensus": 891.0,
+   "expected_total": 903.0,
+   "expected_finish": 5.0,
+   "win_pct": 5.9,
    "finish_odds": [
-    6.7,
-    9.4,
-    13.2,
-    15.1,
-    16.2,
-    14.9,
-    11.2,
-    7.9,
-    4.0,
-    1.2,
+    5.9,
+    8.9,
+    12.6,
+    14.8,
+    16.3,
+    15.4,
+    11.8,
+    8.5,
+    4.3,
+    1.4,
     0.2,
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.0
+   "win_change": -0.8
   },
   {
    "id": 9,
@@ -202,23 +202,23 @@
    "slot": 9,
    "rank": 7,
    "proj_rank": 7,
-   "points": 414,
+   "points": 415,
    "proj_consensus": 853.0,
    "expected_total": 862.0,
-   "expected_finish": 6.87,
+   "expected_finish": 6.76,
    "win_pct": 0.9,
    "finish_odds": [
     0.9,
-    2.2,
-    3.9,
-    6.6,
-    10.1,
-    14.5,
-    19.6,
-    20.0,
-    14.5,
-    6.4,
-    1.1,
+    2.4,
+    4.2,
+    7.0,
+    11.0,
+    15.0,
+    19.7,
+    19.1,
+    13.7,
+    5.9,
+    1.0,
     0.1
    ],
    "rank_change": 0,
@@ -230,27 +230,27 @@
    "slot": 10,
    "rank": 8,
    "proj_rank": 8,
-   "points": 382,
-   "proj_consensus": 845.0,
-   "expected_total": 858.0,
-   "expected_finish": 7.05,
-   "win_pct": 0.9,
+   "points": 383,
+   "proj_consensus": 841.0,
+   "expected_total": 854.0,
+   "expected_finish": 7.12,
+   "win_pct": 0.8,
    "finish_odds": [
-    0.9,
-    2.1,
-    3.8,
-    6.1,
-    9.4,
-    13.2,
-    17.6,
-    20.0,
-    16.0,
-    8.8,
-    1.7,
+    0.8,
+    2.0,
+    3.6,
+    5.9,
+    8.7,
+    13.1,
+    17.3,
+    20.4,
+    16.6,
+    9.5,
+    1.8,
     0.2
    ],
    "rank_change": 0,
-   "win_change": -0.5
+   "win_change": -0.6
   },
   {
    "id": 4,
@@ -258,24 +258,24 @@
    "slot": 4,
    "rank": 9,
    "proj_rank": 9,
-   "points": 372,
+   "points": 375,
    "proj_consensus": 808.0,
-   "expected_total": 824.0,
-   "expected_finish": 8.4,
+   "expected_total": 823.0,
+   "expected_finish": 8.38,
    "win_pct": 0.2,
    "finish_odds": [
     0.2,
     0.7,
     1.3,
-    2.2,
-    3.9,
+    2.3,
+    4.0,
     6.4,
-    10.4,
+    10.7,
     17.4,
-    27.2,
+    27.3,
     22.5,
-    6.6,
-    1.1
+    6.2,
+    1.0
    ],
    "rank_change": 0,
    "win_change": -0.0
@@ -287,26 +287,26 @@
    "rank": 10,
    "proj_rank": 10,
    "points": 349,
-   "proj_consensus": 784.0,
-   "expected_total": 797.0,
-   "expected_finish": 9.34,
-   "win_pct": 0.1,
+   "proj_consensus": 782.0,
+   "expected_total": 796.0,
+   "expected_finish": 9.33,
+   "win_pct": 0.0,
    "finish_odds": [
-    0.1,
+    0.0,
     0.1,
     0.4,
     0.7,
-    1.6,
+    1.7,
     3.0,
     5.7,
     10.8,
     21.5,
-    37.1,
-    15.4,
-    3.7
+    37.5,
+    15.0,
+    3.6
    ],
    "rank_change": 0,
-   "win_change": 0.1
+   "win_change": -0.0
   },
   {
    "id": 8,
@@ -314,10 +314,10 @@
    "slot": 8,
    "rank": 11,
    "proj_rank": 11,
-   "points": 328,
-   "proj_consensus": 730.0,
-   "expected_total": 736.0,
-   "expected_finish": 10.99,
+   "points": 329,
+   "proj_consensus": 727.0,
+   "expected_total": 734.0,
+   "expected_finish": 11.01,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
@@ -325,13 +325,13 @@
     0.0,
     0.0,
     0.1,
-    0.2,
+    0.1,
     0.5,
-    1.4,
-    4.6,
-    14.3,
-    47.9,
-    30.9
+    1.2,
+    4.4,
+    13.8,
+    48.4,
+    31.3
    ],
    "rank_change": 0,
    "win_change": 0.0
@@ -343,9 +343,9 @@
    "rank": 12,
    "proj_rank": 12,
    "points": 310,
-   "proj_consensus": 694.0,
-   "expected_total": 710.0,
-   "expected_finish": 11.5,
+   "proj_consensus": 693.0,
+   "expected_total": 708.0,
+   "expected_finish": 11.51,
    "win_pct": 0.0,
    "finish_odds": [
     0.0,
@@ -357,9 +357,9 @@
     0.2,
     0.7,
     1.8,
-    6.5,
-    26.8,
-    63.9
+    6.4,
+    27.2,
+    63.7
    ],
    "rank_change": 0,
    "win_change": 0.0
@@ -401,7 +401,7 @@
    "round": 1,
    "overall": 1,
    "counts": true,
-   "vs_round": 37.3
+   "vs_round": 37.2
   },
   {
    "nhl_id": 8478420,
@@ -423,22 +423,22 @@
     "GWG": 3,
     "HT": 1
    },
-   "proj": 86.2,
-   "proj_left": 40.2,
-   "games_left": 31.0,
-   "proj_gp": 65.0,
+   "proj": 85.1,
+   "proj_left": 39.1,
+   "games_left": 30.0,
+   "proj_gp": 64.0,
    "sources": {
-    "ESPN": 85.6,
-    "NHL.com": 88.6,
-    "CBS": 86.8,
-    "HockeyBangers": 83.7
+    "ESPN": 84.5,
+    "NHL.com": 87.4,
+    "CBS": 85.7,
+    "HockeyBangers": 82.7
    },
    "age": 30.2,
    "manager_id": 1,
    "round": 2,
    "overall": 24,
    "counts": true,
-   "vs_round": -0.6
+   "vs_round": -0.8
   },
   {
    "nhl_id": 8478483,
@@ -475,7 +475,7 @@
    "round": 3,
    "overall": 25,
    "counts": true,
-   "vs_round": 7.9
+   "vs_round": 7.7
   },
   {
    "nhl_id": 8475167,
@@ -623,7 +623,7 @@
    "round": 7,
    "overall": 73,
    "counts": true,
-   "vs_round": 13.3
+   "vs_round": 13.2
   },
   {
    "nhl_id": 8484227,
@@ -660,7 +660,7 @@
    "round": 8,
    "overall": 96,
    "counts": true,
-   "vs_round": 8.8
+   "vs_round": 8.7
   },
   {
    "nhl_id": 8482661,
@@ -698,7 +698,7 @@
    "round": 9,
    "overall": 97,
    "counts": true,
-   "vs_round": 24.9
+   "vs_round": 24.8
   },
   {
    "nhl_id": 8478449,
@@ -713,29 +713,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3904183.png",
    "injury": null,
    "points": 31,
-   "gp": 36,
+   "gp": 37,
    "stats": {
     "G": 10,
     "A": 19,
     "GWG": 2,
     "HT": 0
    },
-   "proj": 69.8,
-   "proj_left": 38.8,
-   "games_left": 43.0,
+   "proj": 68.5,
+   "proj_left": 37.5,
+   "games_left": 42.0,
    "proj_gp": 79.0,
    "sources": {
-    "ESPN": 69.2,
-    "NHL.com": 73.4,
-    "CBS": 67.8,
-    "HockeyBangers": 69.0
+    "ESPN": 67.9,
+    "NHL.com": 72.0,
+    "CBS": 66.6,
+    "HockeyBangers": 67.8
    },
    "age": 30.1,
    "manager_id": 1,
    "round": 10,
    "overall": 120,
    "counts": true,
-   "vs_round": 0.5
+   "vs_round": 0.3
   },
   {
    "nhl_id": 8477495,
@@ -794,15 +794,15 @@
     "GWG": 2,
     "HT": 0
    },
-   "proj": 50.5,
-   "proj_left": 29.5,
-   "games_left": 31.0,
-   "proj_gp": 56.0,
+   "proj": 49.6,
+   "proj_left": 28.6,
+   "games_left": 30.0,
+   "proj_gp": 55.0,
    "sources": {
-    "ESPN": 50.4,
+    "ESPN": 49.5,
     "NHL.com": null,
-    "CBS": 51.5,
-    "HockeyBangers": 49.6
+    "CBS": 50.6,
+    "HockeyBangers": 48.8
    },
    "age": 30.4,
    "manager_id": 1,
@@ -995,7 +995,7 @@
    "round": 1,
    "overall": 2,
    "counts": true,
-   "vs_round": -18.7
+   "vs_round": -18.8
   },
   {
    "nhl_id": 8479323,
@@ -1032,7 +1032,7 @@
    "round": 2,
    "overall": 23,
    "counts": true,
-   "vs_round": -5.6
+   "vs_round": -5.8
   },
   {
    "nhl_id": 8481559,
@@ -1047,29 +1047,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4565222.png",
    "injury": null,
    "points": 57,
-   "gp": 39,
+   "gp": 40,
    "stats": {
     "G": 18,
     "A": 33,
     "GWG": 6,
     "HT": 0
    },
-   "proj": 105.5,
-   "proj_left": 48.5,
-   "games_left": 33.0,
+   "proj": 103.8,
+   "proj_left": 46.8,
+   "games_left": 32.0,
    "proj_gp": 72.0,
    "sources": {
-    "ESPN": 103.7,
-    "NHL.com": 105.2,
-    "CBS": 108.7,
-    "HockeyBangers": 104.5
+    "ESPN": 102.1,
+    "NHL.com": 103.5,
+    "CBS": 106.9,
+    "HockeyBangers": 102.8
    },
    "age": 25.6,
    "manager_id": 2,
    "round": 3,
    "overall": 26,
    "counts": true,
-   "vs_round": 17.9
+   "vs_round": 17.7
   },
   {
    "nhl_id": 8474600,
@@ -1129,14 +1129,14 @@
     "SO": 0,
     "G": 0
    },
-   "proj": 41.5,
-   "proj_left": 24.5,
+   "proj": 40.5,
+   "proj_left": 23.5,
    "games_left": 19.0,
    "proj_gp": 35.0,
    "sources": {
-    "ESPN": 44.1,
+    "ESPN": 43.1,
     "NHL.com": null,
-    "CBS": 38.8,
+    "CBS": 37.9,
     "HockeyBangers": null
    },
    "age": 25.6,
@@ -1159,22 +1159,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4697386.png",
    "injury": null,
    "points": 23,
-   "gp": 30,
+   "gp": 31,
    "stats": {
     "G": 3,
     "A": 16,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 59.1,
-   "proj_left": 36.1,
+   "proj": 57.8,
+   "proj_left": 34.8,
    "games_left": 39.0,
-   "proj_gp": 69.0,
+   "proj_gp": 70.0,
    "sources": {
-    "ESPN": 58.9,
-    "NHL.com": 62.5,
-    "CBS": 57.6,
-    "HockeyBangers": 57.4
+    "ESPN": 57.6,
+    "NHL.com": 61.1,
+    "CBS": 56.4,
+    "HockeyBangers": 56.1
    },
    "age": 24.5,
    "manager_id": 2,
@@ -1218,7 +1218,7 @@
    "round": 7,
    "overall": 74,
    "counts": true,
-   "vs_round": 13.3
+   "vs_round": 13.2
   },
   {
    "nhl_id": 8484144,
@@ -1255,7 +1255,7 @@
    "round": 8,
    "overall": 95,
    "counts": false,
-   "vs_round": -8.2
+   "vs_round": -8.3
   },
   {
    "nhl_id": 8480002,
@@ -1270,29 +1270,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4233555.png",
    "injury": null,
    "points": 40,
-   "gp": 39,
+   "gp": 40,
    "stats": {
     "G": 19,
     "A": 16,
     "GWG": 4,
     "HT": 1
    },
-   "proj": 84.7,
-   "proj_left": 44.7,
-   "games_left": 44.0,
+   "proj": 83.2,
+   "proj_left": 43.2,
+   "games_left": 43.0,
    "proj_gp": 83.0,
    "sources": {
-    "ESPN": 82.9,
-    "NHL.com": 82.0,
-    "CBS": 89.7,
-    "HockeyBangers": 84.2
+    "ESPN": 81.4,
+    "NHL.com": 80.6,
+    "CBS": 88.0,
+    "HockeyBangers": 82.7
    },
    "age": 28.0,
    "manager_id": 2,
    "round": 9,
    "overall": 98,
    "counts": true,
-   "vs_round": 8.9
+   "vs_round": 8.8
   },
   {
    "nhl_id": 8481581,
@@ -1307,29 +1307,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4565239.png",
    "injury": null,
    "points": 27,
-   "gp": 36,
+   "gp": 37,
    "stats": {
     "G": 3,
     "A": 19,
     "GWG": 2,
     "HT": 0
    },
-   "proj": 59.0,
-   "proj_left": 32.0,
-   "games_left": 43.0,
+   "proj": 57.9,
+   "proj_left": 30.9,
+   "games_left": 42.0,
    "proj_gp": 79.0,
    "sources": {
-    "ESPN": 58.0,
-    "NHL.com": 60.6,
-    "CBS": 57.9,
-    "HockeyBangers": 59.6
+    "ESPN": 56.9,
+    "NHL.com": 59.5,
+    "CBS": 56.9,
+    "HockeyBangers": 58.5
    },
    "age": 25.4,
    "manager_id": 2,
    "round": 10,
    "overall": 119,
    "counts": true,
-   "vs_round": -3.5
+   "vs_round": -3.7
   },
   {
    "nhl_id": 8475913,
@@ -1589,7 +1589,7 @@
    "round": 1,
    "overall": 3,
    "counts": true,
-   "vs_round": -9.7
+   "vs_round": -9.8
   },
   {
    "nhl_id": 8485366,
@@ -1604,29 +1604,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5291933.png",
    "injury": null,
    "points": 52,
-   "gp": 38,
+   "gp": 39,
    "stats": {
     "G": 13,
     "A": 23,
     "GWG": 3,
     "HT": 1
    },
-   "proj": 109.6,
-   "proj_left": 57.6,
-   "games_left": 46.0,
+   "proj": 107.6,
+   "proj_left": 55.6,
+   "games_left": 45.0,
    "proj_gp": 84.0,
    "sources": {
-    "ESPN": 107.5,
-    "NHL.com": 112.0,
-    "CBS": 111.0,
-    "HockeyBangers": 107.8
+    "ESPN": 105.6,
+    "NHL.com": 110.0,
+    "CBS": 109.0,
+    "HockeyBangers": 105.9
    },
    "age": 19.3,
    "manager_id": 3,
    "round": 2,
    "overall": 22,
    "counts": true,
-   "vs_round": 5.4
+   "vs_round": 5.2
   },
   {
    "nhl_id": 8479420,
@@ -1663,7 +1663,7 @@
    "round": 3,
    "overall": 27,
    "counts": true,
-   "vs_round": 8.9
+   "vs_round": 8.7
   },
   {
    "nhl_id": 8474593,
@@ -1753,22 +1753,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4697384.png",
    "injury": null,
    "points": 45,
-   "gp": 38,
+   "gp": 39,
    "stats": {
     "G": 20,
     "A": 23,
     "GWG": 2,
     "HT": 0
    },
-   "proj": 95.7,
-   "proj_left": 50.7,
-   "games_left": 45.0,
+   "proj": 93.9,
+   "proj_left": 48.9,
+   "games_left": 44.0,
    "proj_gp": 83.0,
    "sources": {
-    "ESPN": 94.2,
+    "ESPN": 92.6,
     "NHL.com": null,
-    "CBS": 97.2,
-    "HockeyBangers": 95.5
+    "CBS": 95.4,
+    "HockeyBangers": 93.8
    },
    "age": 25.0,
    "manager_id": 3,
@@ -1812,7 +1812,7 @@
    "round": 7,
    "overall": 75,
    "counts": true,
-   "vs_round": 8.3
+   "vs_round": 8.2
   },
   {
    "nhl_id": 8474564,
@@ -1849,7 +1849,7 @@
    "round": 8,
    "overall": 94,
    "counts": true,
-   "vs_round": 14.8
+   "vs_round": 14.7
   },
   {
    "nhl_id": 8476885,
@@ -1886,7 +1886,7 @@
    "round": 9,
    "overall": 99,
    "counts": true,
-   "vs_round": -9.1
+   "vs_round": -9.2
   },
   {
    "nhl_id": 8477986,
@@ -1923,7 +1923,7 @@
    "round": 10,
    "overall": 118,
    "counts": true,
-   "vs_round": 7.5
+   "vs_round": 7.3
   },
   {
    "nhl_id": 8482093,
@@ -2183,7 +2183,7 @@
    "round": 1,
    "overall": 4,
    "counts": true,
-   "vs_round": 4.3
+   "vs_round": 4.2
   },
   {
    "nhl_id": 8479979,
@@ -2197,23 +2197,23 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8479979.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4196914.png",
    "injury": null,
-   "points": 57,
-   "gp": 28,
+   "points": 58,
+   "gp": 29,
    "stats": {
-    "GS": 27,
+    "GS": 28,
     "W": 19,
-    "OTL": 1,
+    "OTL": 2,
     "SO": 6,
     "G": 0
    },
-   "proj": 115.1,
-   "proj_left": 58.1,
+   "proj": 114.9,
+   "proj_left": 56.9,
    "games_left": 34.0,
-   "proj_gp": 62.0,
+   "proj_gp": 63.0,
    "sources": {
-    "ESPN": 119.4,
+    "ESPN": 119.2,
     "NHL.com": null,
-    "CBS": 110.7,
+    "CBS": 110.6,
     "HockeyBangers": null
    },
    "age": 28.0,
@@ -2221,7 +2221,7 @@
    "round": 2,
    "overall": 21,
    "counts": true,
-   "vs_round": 10.4
+   "vs_round": 11.2
   },
   {
    "nhl_id": 8481540,
@@ -2235,30 +2235,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8481540.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4565236.png",
    "injury": null,
-   "points": 31,
-   "gp": 39,
+   "points": 32,
+   "gp": 40,
    "stats": {
     "G": 15,
-    "A": 13,
+    "A": 14,
     "GWG": 3,
     "HT": 0
    },
    "proj": 73.5,
-   "proj_left": 42.5,
-   "games_left": 44.0,
+   "proj_left": 41.5,
+   "games_left": 43.0,
    "proj_gp": 83.0,
    "sources": {
-    "ESPN": 73.5,
+    "ESPN": 73.6,
     "NHL.com": 75.9,
-    "CBS": 72.3,
-    "HockeyBangers": 72.1
+    "CBS": 72.4,
+    "HockeyBangers": 72.2
    },
    "age": 26.0,
    "manager_id": 4,
    "round": 3,
    "overall": 28,
    "counts": true,
-   "vs_round": -8.1
+   "vs_round": -7.3
   },
   {
    "nhl_id": 8479345,
@@ -2406,7 +2406,7 @@
    "round": 7,
    "overall": 76,
    "counts": false,
-   "vs_round": -1.7
+   "vs_round": -1.8
   },
   {
    "nhl_id": 8478397,
@@ -2443,7 +2443,7 @@
    "round": 8,
    "overall": 93,
    "counts": false,
-   "vs_round": -9.2
+   "vs_round": -9.3
   },
   {
    "nhl_id": 8480208,
@@ -2457,30 +2457,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8480208.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4271734.png",
    "injury": null,
-   "points": 30,
-   "gp": 38,
+   "points": 31,
+   "gp": 39,
    "stats": {
     "G": 15,
-    "A": 13,
+    "A": 14,
     "GWG": 1,
     "HT": 1
    },
-   "proj": 68.7,
-   "proj_left": 38.7,
-   "games_left": 44.0,
+   "proj": 69.0,
+   "proj_left": 38.0,
+   "games_left": 43.0,
    "proj_gp": 82.0,
    "sources": {
-    "ESPN": 67.2,
-    "NHL.com": 70.3,
-    "CBS": 69.8,
-    "HockeyBangers": 67.7
+    "ESPN": 67.5,
+    "NHL.com": 70.4,
+    "CBS": 70.0,
+    "HockeyBangers": 67.9
    },
    "age": 28.7,
    "manager_id": 4,
    "round": 9,
    "overall": 100,
    "counts": true,
-   "vs_round": -1.1
+   "vs_round": -0.2
   },
   {
    "nhl_id": 8475754,
@@ -2517,7 +2517,7 @@
    "round": 10,
    "overall": 117,
    "counts": true,
-   "vs_round": 1.5
+   "vs_round": 1.3
   },
   {
    "nhl_id": 8480807,
@@ -2651,15 +2651,15 @@
     "GWG": 2,
     "HT": 0
    },
-   "proj": 58.5,
-   "proj_left": 27.5,
-   "games_left": 30.0,
-   "proj_gp": 65.0,
+   "proj": 57.7,
+   "proj_left": 26.7,
+   "games_left": 29.0,
+   "proj_gp": 64.0,
    "sources": {
-    "ESPN": 57.4,
-    "NHL.com": 60.3,
-    "CBS": 58.9,
-    "HockeyBangers": 57.2
+    "ESPN": 56.6,
+    "NHL.com": 59.5,
+    "CBS": 58.1,
+    "HockeyBangers": 56.5
    },
    "age": 31.7,
    "manager_id": 4,
@@ -2718,22 +2718,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4565228.png",
    "injury": null,
    "points": 24,
-   "gp": 38,
+   "gp": 39,
    "stats": {
     "G": 11,
     "A": 13,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 56.1,
-   "proj_left": 32.1,
-   "games_left": 46.0,
+   "proj": 55.0,
+   "proj_left": 31.0,
+   "games_left": 45.0,
    "proj_gp": 84.0,
    "sources": {
-    "ESPN": 55.9,
-    "NHL.com": 56.6,
-    "CBS": 56.2,
-    "HockeyBangers": 55.6
+    "ESPN": 54.9,
+    "NHL.com": 55.4,
+    "CBS": 55.1,
+    "HockeyBangers": 54.5
    },
    "age": 25.9,
    "manager_id": 4,
@@ -2777,7 +2777,7 @@
    "round": 1,
    "overall": 5,
    "counts": true,
-   "vs_round": -15.7
+   "vs_round": -15.8
   },
   {
    "nhl_id": 8478178,
@@ -2814,7 +2814,7 @@
    "round": 2,
    "overall": 20,
    "counts": true,
-   "vs_round": -17.6
+   "vs_round": -17.8
   },
   {
    "nhl_id": 8475809,
@@ -2852,7 +2852,7 @@
    "round": 3,
    "overall": 29,
    "counts": true,
-   "vs_round": -19.1
+   "vs_round": -19.3
   },
   {
    "nhl_id": 8476887,
@@ -3000,7 +3000,7 @@
    "round": 7,
    "overall": 77,
    "counts": false,
-   "vs_round": -20.7
+   "vs_round": -20.8
   },
   {
    "nhl_id": 8480830,
@@ -3037,7 +3037,7 @@
    "round": 8,
    "overall": 92,
    "counts": true,
-   "vs_round": 4.8
+   "vs_round": 4.7
   },
   {
    "nhl_id": 8482720,
@@ -3074,7 +3074,7 @@
    "round": 9,
    "overall": 101,
    "counts": true,
-   "vs_round": -0.1
+   "vs_round": -0.2
   },
   {
    "nhl_id": 8475753,
@@ -3111,7 +3111,7 @@
    "round": 10,
    "overall": 116,
    "counts": true,
-   "vs_round": -8.5
+   "vs_round": -8.7
   },
   {
    "nhl_id": 8482684,
@@ -3126,22 +3126,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4874719.png",
    "injury": null,
    "points": 45,
-   "gp": 39,
+   "gp": 40,
    "stats": {
     "G": 14,
     "A": 15,
     "GWG": 2,
     "HT": 0
    },
-   "proj": 82.3,
-   "proj_left": 37.3,
-   "games_left": 39.0,
+   "proj": 81.0,
+   "proj_left": 36.0,
+   "games_left": 38.0,
    "proj_gp": 78.0,
    "sources": {
-    "ESPN": 79.5,
-    "NHL.com": 81.8,
-    "CBS": 84.8,
-    "HockeyBangers": 83.3
+    "ESPN": 78.3,
+    "NHL.com": 80.5,
+    "CBS": 83.4,
+    "HockeyBangers": 82.0
    },
    "age": 23.3,
    "manager_id": 5,
@@ -3319,15 +3319,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 12.7,
-   "proj_left": 5.7,
+   "proj": 12.4,
+   "proj_left": 5.4,
    "games_left": 13.0,
    "proj_gp": 44.0,
    "sources": {
     "ESPN": null,
-    "NHL.com": 14.7,
-    "CBS": 11.8,
-    "HockeyBangers": 11.5
+    "NHL.com": 14.4,
+    "CBS": 11.7,
+    "HockeyBangers": 11.3
    },
    "age": 32.9,
    "manager_id": 5,
@@ -3371,7 +3371,7 @@
    "round": 1,
    "overall": 6,
    "counts": true,
-   "vs_round": 24.3
+   "vs_round": 24.2
   },
   {
    "nhl_id": 8480839,
@@ -3408,7 +3408,7 @@
    "round": 2,
    "overall": 19,
    "counts": true,
-   "vs_round": -2.6
+   "vs_round": -2.8
   },
   {
    "nhl_id": 8478398,
@@ -3445,7 +3445,7 @@
    "round": 3,
    "overall": 30,
    "counts": true,
-   "vs_round": 11.9
+   "vs_round": 11.7
   },
   {
    "nhl_id": 8476460,
@@ -3593,7 +3593,7 @@
    "round": 7,
    "overall": 78,
    "counts": true,
-   "vs_round": 12.3
+   "vs_round": 12.2
   },
   {
    "nhl_id": 8480280,
@@ -3616,14 +3616,14 @@
     "SO": 1,
     "G": 0
    },
-   "proj": 59.0,
-   "proj_left": 29.0,
-   "games_left": 25.0,
-   "proj_gp": 52.0,
+   "proj": 57.7,
+   "proj_left": 27.7,
+   "games_left": 24.0,
+   "proj_gp": 51.0,
    "sources": {
-    "ESPN": 59.5,
+    "ESPN": 58.2,
     "NHL.com": null,
-    "CBS": 58.5,
+    "CBS": 57.3,
     "HockeyBangers": null
    },
    "age": 28.1,
@@ -3631,7 +3631,7 @@
    "round": 8,
    "overall": 91,
    "counts": true,
-   "vs_round": 3.8
+   "vs_round": 3.7
   },
   {
    "nhl_id": 8478407,
@@ -3668,7 +3668,7 @@
    "round": 9,
    "overall": 102,
    "counts": true,
-   "vs_round": -1.1
+   "vs_round": -1.2
   },
   {
    "nhl_id": 8478445,
@@ -3683,29 +3683,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3899946.png",
    "injury": null,
    "points": 15,
-   "gp": 20,
+   "gp": 21,
    "stats": {
     "G": 4,
     "A": 10,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 52.3,
-   "proj_left": 37.3,
-   "games_left": 42.0,
+   "proj": 50.9,
+   "proj_left": 35.9,
+   "games_left": 41.0,
    "proj_gp": 62.0,
    "sources": {
-    "ESPN": 50.5,
+    "ESPN": 49.1,
     "NHL.com": null,
-    "CBS": 53.6,
-    "HockeyBangers": 52.8
+    "CBS": 52.1,
+    "HockeyBangers": 51.4
    },
    "age": 29.6,
    "manager_id": 6,
    "round": 10,
    "overall": 115,
    "counts": false,
-   "vs_round": -15.5
+   "vs_round": -15.7
   },
   {
    "nhl_id": 8475171,
@@ -3965,7 +3965,7 @@
    "round": 1,
    "overall": 7,
    "counts": true,
-   "vs_round": -4.7
+   "vs_round": -4.8
   },
   {
    "nhl_id": 8480803,
@@ -4002,7 +4002,7 @@
    "round": 2,
    "overall": 18,
    "counts": true,
-   "vs_round": 28.4
+   "vs_round": 28.2
   },
   {
    "nhl_id": 8482740,
@@ -4016,30 +4016,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482740.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4874740.png",
    "injury": null,
-   "points": 43,
-   "gp": 34,
+   "points": 45,
+   "gp": 35,
    "stats": {
-    "G": 17,
+    "G": 19,
     "A": 23,
     "GWG": 2,
     "HT": 1
    },
-   "proj": 100.3,
-   "proj_left": 57.3,
-   "games_left": 48.0,
+   "proj": 101.6,
+   "proj_left": 56.6,
+   "games_left": 47.0,
    "proj_gp": 82.0,
    "sources": {
-    "ESPN": 99.4,
-    "NHL.com": 103.2,
-    "CBS": 98.8,
-    "HockeyBangers": 99.7
+    "ESPN": 100.8,
+    "NHL.com": 104.4,
+    "CBS": 100.1,
+    "HockeyBangers": 101.0
    },
    "age": 23.6,
    "manager_id": 7,
    "round": 3,
    "overall": 31,
    "counts": true,
-   "vs_round": 3.9
+   "vs_round": 5.7
   },
   {
    "nhl_id": 8478872,
@@ -4188,7 +4188,7 @@
    "round": 7,
    "overall": 79,
    "counts": false,
-   "vs_round": -16.7
+   "vs_round": -16.8
   },
   {
    "nhl_id": 8480893,
@@ -4225,7 +4225,7 @@
    "round": 8,
    "overall": 90,
    "counts": false,
-   "vs_round": -6.2
+   "vs_round": -6.3
   },
   {
    "nhl_id": 8477951,
@@ -4262,7 +4262,7 @@
    "round": 9,
    "overall": 103,
    "counts": true,
-   "vs_round": -2.1
+   "vs_round": -2.2
   },
   {
    "nhl_id": 8475158,
@@ -4299,7 +4299,7 @@
    "round": 10,
    "overall": 114,
    "counts": true,
-   "vs_round": 8.5
+   "vs_round": 8.3
   },
   {
    "nhl_id": 8484768,
@@ -4536,30 +4536,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8477956.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3114778.png",
    "injury": null,
-   "points": 39,
-   "gp": 32,
+   "points": 40,
+   "gp": 33,
    "stats": {
-    "G": 11,
+    "G": 12,
     "A": 27,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 96.3,
-   "proj_left": 57.3,
-   "games_left": 44.0,
+   "proj": 95.9,
+   "proj_left": 55.9,
+   "games_left": 43.0,
    "proj_gp": 76.0,
    "sources": {
-    "ESPN": 95.2,
-    "NHL.com": 95.5,
-    "CBS": 99.2,
-    "HockeyBangers": 95.2
+    "ESPN": 94.8,
+    "NHL.com": 95.1,
+    "CBS": 98.7,
+    "HockeyBangers": 94.8
    },
    "age": 30.6,
    "manager_id": 8,
    "round": 1,
    "overall": 8,
    "counts": true,
-   "vs_round": -12.7
+   "vs_round": -11.8
   },
   {
    "nhl_id": 8479318,
@@ -4596,7 +4596,7 @@
    "round": 2,
    "overall": 17,
    "counts": true,
-   "vs_round": -3.6
+   "vs_round": -3.8
   },
   {
    "nhl_id": 8483515,
@@ -4618,22 +4618,22 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 54.0,
-   "proj_left": 28.0,
-   "games_left": 35.0,
-   "proj_gp": 74.0,
+   "proj": 53.2,
+   "proj_left": 27.2,
+   "games_left": 34.0,
+   "proj_gp": 73.0,
    "sources": {
-    "ESPN": 53.5,
-    "NHL.com": 54.4,
+    "ESPN": 52.7,
+    "NHL.com": 53.6,
     "CBS": null,
-    "HockeyBangers": 54.1
+    "HockeyBangers": 53.3
    },
    "age": 22.7,
    "manager_id": 8,
    "round": 3,
    "overall": 32,
    "counts": false,
-   "vs_round": -13.1
+   "vs_round": -13.3
   },
   {
    "nhl_id": 8480865,
@@ -4648,22 +4648,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4352732.png",
    "injury": null,
    "points": 13,
-   "gp": 39,
+   "gp": 40,
    "stats": {
     "G": 2,
     "A": 9,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 38.0,
-   "proj_left": 25.0,
-   "games_left": 45.0,
+   "proj": 37.1,
+   "proj_left": 24.1,
+   "games_left": 44.0,
    "proj_gp": 84.0,
    "sources": {
-    "ESPN": 38.8,
-    "NHL.com": 39.5,
-    "CBS": 36.9,
-    "HockeyBangers": 36.7
+    "ESPN": 37.9,
+    "NHL.com": 38.6,
+    "CBS": 36.1,
+    "HockeyBangers": 35.9
    },
    "age": 27.0,
    "manager_id": 8,
@@ -4782,7 +4782,7 @@
    "round": 7,
    "overall": 80,
    "counts": false,
-   "vs_round": -11.7
+   "vs_round": -11.8
   },
   {
    "nhl_id": 8484166,
@@ -4819,7 +4819,7 @@
    "round": 8,
    "overall": 89,
    "counts": false,
-   "vs_round": -6.2
+   "vs_round": -6.3
   },
   {
    "nhl_id": 8478469,
@@ -4834,29 +4834,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3900219.png",
    "injury": null,
    "points": 21,
-   "gp": 34,
+   "gp": 35,
    "stats": {
     "G": 2,
     "A": 17,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 51.3,
-   "proj_left": 30.3,
-   "games_left": 46.0,
+   "proj": 50.3,
+   "proj_left": 29.3,
+   "games_left": 45.0,
    "proj_gp": 80.0,
    "sources": {
-    "ESPN": 50.8,
-    "NHL.com": 50.4,
-    "CBS": 52.2,
-    "HockeyBangers": 51.8
+    "ESPN": 49.7,
+    "NHL.com": 49.4,
+    "CBS": 51.1,
+    "HockeyBangers": 50.8
    },
    "age": 29.9,
    "manager_id": 8,
    "round": 9,
    "overall": 104,
    "counts": true,
-   "vs_round": -10.1
+   "vs_round": -10.2
   },
   {
    "nhl_id": 8484387,
@@ -4893,7 +4893,7 @@
    "round": 10,
    "overall": 113,
    "counts": true,
-   "vs_round": -2.5
+   "vs_round": -2.7
   },
   {
    "nhl_id": 8482077,
@@ -5153,7 +5153,7 @@
    "round": 1,
    "overall": 9,
    "counts": true,
-   "vs_round": 10.3
+   "vs_round": 10.2
   },
   {
    "nhl_id": 8483457,
@@ -5167,30 +5167,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5080230.png",
    "injury": null,
-   "points": 45,
-   "gp": 39,
+   "points": 46,
+   "gp": 40,
    "stats": {
     "G": 6,
-    "A": 32,
+    "A": 33,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 92.7,
-   "proj_left": 47.7,
-   "games_left": 43.0,
+   "proj": 92.6,
+   "proj_left": 46.6,
+   "games_left": 42.0,
    "proj_gp": 82.0,
    "sources": {
-    "ESPN": 91.5,
-    "NHL.com": 94.7,
-    "CBS": 92.5,
-    "HockeyBangers": 92.3
+    "ESPN": 91.4,
+    "NHL.com": 94.5,
+    "CBS": 92.4,
+    "HockeyBangers": 92.2
    },
    "age": 22.9,
    "manager_id": 9,
    "round": 2,
    "overall": 16,
    "counts": true,
-   "vs_round": -1.6
+   "vs_round": -0.8
   },
   {
    "nhl_id": 8481557,
@@ -5227,7 +5227,7 @@
    "round": 3,
    "overall": 33,
    "counts": true,
-   "vs_round": 9.9
+   "vs_round": 9.7
   },
   {
    "nhl_id": 8479410,
@@ -5286,15 +5286,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 25.5,
-   "proj_left": 23.5,
-   "games_left": 28.0,
-   "proj_gp": 33.0,
+   "proj": 24.8,
+   "proj_left": 22.8,
+   "games_left": 27.0,
+   "proj_gp": 32.0,
    "sources": {
-    "ESPN": 22.4,
-    "NHL.com": 29.0,
+    "ESPN": 21.8,
+    "NHL.com": 28.2,
     "CBS": null,
-    "HockeyBangers": 25.1
+    "HockeyBangers": 24.4
    },
    "age": 21.0,
    "manager_id": 9,
@@ -5375,7 +5375,7 @@
    "round": 7,
    "overall": 81,
    "counts": true,
-   "vs_round": 12.3
+   "vs_round": 12.2
   },
   {
    "nhl_id": 8482730,
@@ -5412,7 +5412,7 @@
    "round": 8,
    "overall": 88,
    "counts": true,
-   "vs_round": -2.2
+   "vs_round": -2.3
   },
   {
    "nhl_id": 8481533,
@@ -5449,7 +5449,7 @@
    "round": 9,
    "overall": 105,
    "counts": false,
-   "vs_round": -10.1
+   "vs_round": -10.2
   },
   {
    "nhl_id": 8476462,
@@ -5463,30 +5463,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476462.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/2562605.png",
    "injury": null,
-   "points": 19,
-   "gp": 39,
+   "points": 21,
+   "gp": 40,
    "stats": {
-    "G": 2,
+    "G": 3,
     "A": 15,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 43.9,
-   "proj_left": 24.9,
-   "games_left": 39.0,
+   "proj": 46.0,
+   "proj_left": 25.0,
+   "games_left": 38.0,
    "proj_gp": 78.0,
    "sources": {
-    "ESPN": 42.3,
-    "NHL.com": 44.8,
-    "CBS": 46.3,
-    "HockeyBangers": 42.3
+    "ESPN": 44.4,
+    "NHL.com": 46.8,
+    "CBS": 48.3,
+    "HockeyBangers": 44.4
    },
    "age": 33.5,
    "manager_id": 9,
    "round": 10,
    "overall": 112,
    "counts": false,
-   "vs_round": -11.5
+   "vs_round": -9.7
   },
   {
    "nhl_id": 8480014,
@@ -5747,7 +5747,7 @@
    "round": 1,
    "overall": 10,
    "counts": true,
-   "vs_round": 4.3
+   "vs_round": 4.2
   },
   {
    "nhl_id": 8476883,
@@ -5785,7 +5785,7 @@
    "round": 2,
    "overall": 15,
    "counts": false,
-   "vs_round": -16.6
+   "vs_round": -16.8
   },
   {
    "nhl_id": 8477404,
@@ -5822,7 +5822,7 @@
    "round": 3,
    "overall": 34,
    "counts": true,
-   "vs_round": 4.9
+   "vs_round": 4.7
   },
   {
    "nhl_id": 8480036,
@@ -5837,22 +5837,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4233536.png",
    "injury": null,
    "points": 31,
-   "gp": 31,
+   "gp": 32,
    "stats": {
     "G": 7,
     "A": 15,
     "GWG": 2,
     "HT": 0
    },
-   "proj": 72.7,
-   "proj_left": 41.7,
-   "games_left": 43.0,
+   "proj": 71.3,
+   "proj_left": 40.3,
+   "games_left": 42.0,
    "proj_gp": 74.0,
    "sources": {
-    "ESPN": 72.4,
-    "NHL.com": 74.2,
-    "CBS": 72.4,
-    "HockeyBangers": 71.9
+    "ESPN": 70.9,
+    "NHL.com": 72.8,
+    "CBS": 71.0,
+    "HockeyBangers": 70.5
    },
    "age": 27.4,
    "manager_id": 10,
@@ -5947,30 +5947,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479325.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3988803.png",
    "injury": null,
-   "points": 27,
-   "gp": 32,
+   "points": 28,
+   "gp": 33,
    "stats": {
     "G": 4,
-    "A": 19,
+    "A": 20,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 62.0,
-   "proj_left": 35.0,
-   "games_left": 38.0,
+   "proj": 62.3,
+   "proj_left": 34.3,
+   "games_left": 37.0,
    "proj_gp": 70.0,
    "sources": {
-    "ESPN": 61.4,
-    "NHL.com": 65.1,
-    "CBS": 61.9,
-    "HockeyBangers": 59.8
+    "ESPN": 61.7,
+    "NHL.com": 65.2,
+    "CBS": 62.2,
+    "HockeyBangers": 60.1
    },
    "age": 29.0,
    "manager_id": 10,
    "round": 7,
    "overall": 82,
    "counts": true,
-   "vs_round": -0.7
+   "vs_round": 0.2
   },
   {
    "nhl_id": 8479407,
@@ -5985,29 +5985,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4268771.png",
    "injury": null,
    "points": 27,
-   "gp": 34,
+   "gp": 35,
    "stats": {
     "G": 4,
     "A": 22,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 69.9,
-   "proj_left": 42.9,
-   "games_left": 45.0,
+   "proj": 68.4,
+   "proj_left": 41.4,
+   "games_left": 44.0,
    "proj_gp": 79.0,
    "sources": {
-    "ESPN": 67.7,
-    "NHL.com": 67.7,
-    "CBS": 75.3,
-    "HockeyBangers": 68.8
+    "ESPN": 66.2,
+    "NHL.com": 66.2,
+    "CBS": 73.6,
+    "HockeyBangers": 67.3
    },
    "age": 28.4,
    "manager_id": 10,
    "round": 8,
    "overall": 87,
    "counts": true,
-   "vs_round": 0.8
+   "vs_round": 0.7
   },
   {
    "nhl_id": 8479425,
@@ -6044,7 +6044,7 @@
    "round": 9,
    "overall": 106,
    "counts": true,
-   "vs_round": -3.1
+   "vs_round": -3.2
   },
   {
    "nhl_id": 8480023,
@@ -6081,7 +6081,7 @@
    "round": 10,
    "overall": 111,
    "counts": true,
-   "vs_round": 10.5
+   "vs_round": 10.3
   },
   {
    "nhl_id": 8481604,
@@ -6140,15 +6140,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 31.4,
-   "proj_left": 18.4,
-   "games_left": 37.0,
-   "proj_gp": 71.0,
+   "proj": 31.0,
+   "proj_left": 18.0,
+   "games_left": 36.0,
+   "proj_gp": 70.0,
    "sources": {
-    "ESPN": 30.9,
-    "NHL.com": 33.0,
-    "CBS": 30.8,
-    "HockeyBangers": 31.1
+    "ESPN": 30.5,
+    "NHL.com": 32.6,
+    "CBS": 30.4,
+    "HockeyBangers": 30.7
    },
    "age": 31.2,
    "manager_id": 10,
@@ -6215,14 +6215,14 @@
     "SO": 1,
     "G": 0
    },
-   "proj": 73.7,
-   "proj_left": 38.7,
-   "games_left": 26.0,
-   "proj_gp": 48.0,
+   "proj": 72.2,
+   "proj_left": 37.2,
+   "games_left": 25.0,
+   "proj_gp": 47.0,
    "sources": {
-    "ESPN": 74.5,
+    "ESPN": 73.0,
     "NHL.com": null,
-    "CBS": 72.9,
+    "CBS": 71.4,
     "HockeyBangers": null
    },
    "age": 33.6,
@@ -6289,15 +6289,15 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 24.5,
-   "proj_left": 22.5,
-   "games_left": 29.0,
-   "proj_gp": 33.0,
+   "proj": 23.8,
+   "proj_left": 21.8,
+   "games_left": 28.0,
+   "proj_gp": 32.0,
    "sources": {
-    "ESPN": 19.7,
-    "NHL.com": 28.7,
-    "CBS": 26.0,
-    "HockeyBangers": 23.4
+    "ESPN": 19.2,
+    "NHL.com": 27.9,
+    "CBS": 25.3,
+    "HockeyBangers": 22.8
    },
    "age": 24.2,
    "manager_id": 10,
@@ -6341,7 +6341,7 @@
    "round": 1,
    "overall": 11,
    "counts": true,
-   "vs_round": -5.7
+   "vs_round": -5.8
   },
   {
    "nhl_id": 8478403,
@@ -6378,7 +6378,7 @@
    "round": 2,
    "overall": 14,
    "counts": true,
-   "vs_round": 1.4
+   "vs_round": 1.2
   },
   {
    "nhl_id": 8477939,
@@ -6415,7 +6415,7 @@
    "round": 3,
    "overall": 35,
    "counts": false,
-   "vs_round": -9.1
+   "vs_round": -9.3
   },
   {
    "nhl_id": 8479343,
@@ -6564,7 +6564,7 @@
    "round": 7,
    "overall": 83,
    "counts": false,
-   "vs_round": -5.7
+   "vs_round": -5.8
   },
   {
    "nhl_id": 8484762,
@@ -6601,7 +6601,7 @@
    "round": 8,
    "overall": 86,
    "counts": true,
-   "vs_round": 17.8
+   "vs_round": 17.7
   },
   {
    "nhl_id": 8479987,
@@ -6616,29 +6616,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4268466.png",
    "injury": null,
    "points": 35,
-   "gp": 38,
+   "gp": 39,
    "stats": {
     "G": 12,
     "A": 22,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 76.2,
-   "proj_left": 41.2,
-   "games_left": 45.0,
+   "proj": 74.8,
+   "proj_left": 39.8,
+   "games_left": 44.0,
    "proj_gp": 83.0,
    "sources": {
-    "ESPN": 76.3,
-    "NHL.com": 76.6,
-    "CBS": 76.8,
-    "HockeyBangers": 74.9
+    "ESPN": 74.9,
+    "NHL.com": 75.2,
+    "CBS": 75.4,
+    "HockeyBangers": 73.6
    },
    "age": 28.4,
    "manager_id": 11,
    "round": 9,
    "overall": 107,
    "counts": true,
-   "vs_round": 3.9
+   "vs_round": 3.8
   },
   {
    "nhl_id": 8484873,
@@ -6675,7 +6675,7 @@
    "round": 10,
    "overall": 110,
    "counts": true,
-   "vs_round": 19.5
+   "vs_round": 19.3
   },
   {
    "nhl_id": 8478009,
@@ -6698,14 +6698,14 @@
     "SO": 1,
     "G": 0
    },
-   "proj": 64.2,
-   "proj_left": 30.2,
-   "games_left": 24.0,
-   "proj_gp": 50.0,
+   "proj": 62.9,
+   "proj_left": 28.9,
+   "games_left": 23.0,
+   "proj_gp": 49.0,
    "sources": {
-    "ESPN": 66.9,
+    "ESPN": 65.4,
     "NHL.com": null,
-    "CBS": 61.5,
+    "CBS": 60.3,
     "HockeyBangers": null
    },
    "age": 31.4,
@@ -6913,29 +6913,29 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4233594.png",
    "injury": null,
    "points": 38,
-   "gp": 33,
+   "gp": 34,
    "stats": {
     "G": 15,
     "A": 22,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 85.8,
-   "proj_left": 47.8,
-   "games_left": 40.0,
+   "proj": 84.1,
+   "proj_left": 46.1,
+   "games_left": 39.0,
    "proj_gp": 73.0,
    "sources": {
-    "ESPN": 84.5,
-    "NHL.com": 88.9,
-    "CBS": 84.7,
-    "HockeyBangers": 84.9
+    "ESPN": 82.9,
+    "NHL.com": 87.1,
+    "CBS": 83.0,
+    "HockeyBangers": 83.2
    },
    "age": 27.4,
    "manager_id": 12,
    "round": 1,
    "overall": 12,
    "counts": true,
-   "vs_round": -13.7
+   "vs_round": -13.8
   },
   {
    "nhl_id": 8480027,
@@ -6957,22 +6957,22 @@
     "GWG": 3,
     "HT": 1
    },
-   "proj": 98.1,
-   "proj_left": 49.1,
-   "games_left": 38.0,
-   "proj_gp": 74.0,
+   "proj": 96.8,
+   "proj_left": 47.8,
+   "games_left": 37.0,
+   "proj_gp": 73.0,
    "sources": {
-    "ESPN": 97.2,
-    "NHL.com": 98.7,
-    "CBS": 97.6,
-    "HockeyBangers": 98.9
+    "ESPN": 95.9,
+    "NHL.com": 97.4,
+    "CBS": 96.3,
+    "HockeyBangers": 97.6
    },
    "age": 27.4,
    "manager_id": 12,
    "round": 2,
    "overall": 13,
    "counts": true,
-   "vs_round": 2.4
+   "vs_round": 2.2
   },
   {
    "nhl_id": 8481542,
@@ -7009,7 +7009,7 @@
    "round": 3,
    "overall": 36,
    "counts": true,
-   "vs_round": -16.1
+   "vs_round": -16.3
   },
   {
    "nhl_id": 8480313,
@@ -7158,7 +7158,7 @@
    "round": 7,
    "overall": 84,
    "counts": true,
-   "vs_round": -2.7
+   "vs_round": -2.8
   },
   {
    "nhl_id": 8476875,
@@ -7172,30 +7172,30 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8476875.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/2976851.png",
    "injury": null,
-   "points": 7,
-   "gp": 16,
+   "points": 9,
+   "gp": 17,
    "stats": {
-    "G": 1,
+    "G": 2,
     "A": 5,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 31.1,
-   "proj_left": 24.1,
-   "games_left": 45.0,
+   "proj": 33.6,
+   "proj_left": 24.6,
+   "games_left": 44.0,
    "proj_gp": 61.0,
    "sources": {
-    "ESPN": 33.7,
-    "NHL.com": 30.1,
-    "CBS": 31.7,
-    "HockeyBangers": 28.7
+    "ESPN": 36.2,
+    "NHL.com": 32.7,
+    "CBS": 34.3,
+    "HockeyBangers": 31.4
    },
    "age": 32.8,
    "manager_id": 12,
    "round": 8,
    "overall": 85,
    "counts": false,
-   "vs_round": -19.2
+   "vs_round": -17.3
   },
   {
    "nhl_id": 8477935,
@@ -7232,7 +7232,7 @@
    "round": 9,
    "overall": 108,
    "counts": true,
-   "vs_round": -1.1
+   "vs_round": -1.2
   },
   {
    "nhl_id": 8486067,
@@ -7269,7 +7269,7 @@
    "round": 10,
    "overall": 109,
    "counts": true,
-   "vs_round": -6.5
+   "vs_round": -6.7
   },
   {
    "nhl_id": 8476902,
@@ -7284,22 +7284,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3069352.png",
    "injury": null,
    "points": 6,
-   "gp": 31,
+   "gp": 32,
    "stats": {
     "G": 1,
     "A": 4,
     "GWG": 0,
     "HT": 0
    },
-   "proj": 22.5,
-   "proj_left": 16.5,
-   "games_left": 48.0,
+   "proj": 22.0,
+   "proj_left": 16.0,
+   "games_left": 47.0,
    "proj_gp": 79.0,
    "sources": {
-    "ESPN": 23.3,
-    "NHL.com": 22.5,
+    "ESPN": 22.7,
+    "NHL.com": 21.9,
     "CBS": null,
-    "HockeyBangers": 21.9
+    "HockeyBangers": 21.3
    },
    "age": 32.6,
    "manager_id": 12,
@@ -7432,22 +7432,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3069285.png",
    "injury": null,
    "points": 40,
-   "gp": 23,
+   "gp": 24,
    "stats": {
-    "GS": 23,
+    "GS": 24,
     "W": 18,
     "OTL": 1,
     "SO": 1,
     "G": 0
    },
-   "proj": 81.3,
-   "proj_left": 41.3,
+   "proj": 80.3,
+   "proj_left": 40.3,
    "games_left": 27.0,
-   "proj_gp": 50.0,
+   "proj_gp": 51.0,
    "sources": {
-    "ESPN": 83.8,
+    "ESPN": 82.7,
     "NHL.com": null,
-    "CBS": 78.9,
+    "CBS": 77.8,
     "HockeyBangers": null
    },
    "age": 33.4,
@@ -7470,22 +7470,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5833.png",
    "injury": null,
    "points": 11,
-   "gp": 21,
+   "gp": 22,
    "stats": {
     "G": 3,
     "A": 7,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 35.9,
-   "proj_left": 24.9,
-   "games_left": 40.0,
+   "proj": 35.0,
+   "proj_left": 24.0,
+   "games_left": 39.0,
    "proj_gp": 61.0,
    "sources": {
-    "ESPN": 36.3,
-    "NHL.com": 36.6,
-    "CBS": 37.3,
-    "HockeyBangers": 33.5
+    "ESPN": 35.3,
+    "NHL.com": 35.7,
+    "CBS": 36.3,
+    "HockeyBangers": 32.6
    },
    "age": 35.7,
    "manager_id": 12,
@@ -7702,25 +7702,58 @@
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481721.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4915855.png",
    "injury": null,
-   "points": 37,
-   "gp": 39,
+   "points": 38,
+   "gp": 40,
    "stats": {
     "G": 16,
-    "A": 20,
+    "A": 21,
     "GWG": 1,
     "HT": 0
    },
-   "proj": 57.4,
-   "proj_left": 20.4,
+   "proj": 58.0,
+   "proj_left": 20.0,
    "games_left": 23.0,
-   "proj_gp": 62.0,
+   "proj_gp": 63.0,
    "sources": {
     "ESPN": null,
-    "NHL.com": 60.4,
-    "CBS": 57.2,
-    "HockeyBangers": 54.6
+    "NHL.com": 60.9,
+    "CBS": 57.8,
+    "HockeyBangers": 55.3
    },
    "age": 25.8
+  },
+  {
+   "nhl_id": 8484170,
+   "espn_id": 5188437,
+   "df_id": 38444,
+   "slug": "jacob-fowler",
+   "name": "Jacob Fowler",
+   "pos": "G",
+   "nhl_team": "MTL",
+   "number": 32,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484170.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5188437.png",
+   "injury": null,
+   "points": 37,
+   "gp": 24,
+   "stats": {
+    "GS": 24,
+    "W": 13,
+    "OTL": 5,
+    "SO": 2,
+    "G": 0
+   },
+   "proj": 67.6,
+   "proj_left": 30.6,
+   "games_left": 24.0,
+   "proj_gp": 48.0,
+   "sources": {
+    "ESPN": null,
+    "NHL.com": null,
+    "CBS": 67.6,
+    "HockeyBangers": null
+   },
+   "age": 22.1
   },
   {
    "nhl_id": 8476468,
@@ -7883,39 +7916,6 @@
    "age": 24.2
   },
   {
-   "nhl_id": 8484170,
-   "espn_id": 5188437,
-   "df_id": 38444,
-   "slug": "jacob-fowler",
-   "name": "Jacob Fowler",
-   "pos": "G",
-   "nhl_team": "MTL",
-   "number": 32,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484170.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/5188437.png",
-   "injury": null,
-   "points": 35,
-   "gp": 23,
-   "stats": {
-    "GS": 23,
-    "W": 12,
-    "OTL": 5,
-    "SO": 2,
-    "G": 0
-   },
-   "proj": 65.6,
-   "proj_left": 30.6,
-   "games_left": 24.0,
-   "proj_gp": 47.0,
-   "sources": {
-    "ESPN": null,
-    "NHL.com": null,
-    "CBS": 65.6,
-    "HockeyBangers": null
-   },
-   "age": 22.1
-  },
-  {
    "nhl_id": 8482097,
    "espn_id": 4697389,
    "df_id": 29241,
@@ -7980,6 +7980,70 @@
    "age": 25.5
   },
   {
+   "nhl_id": 8478401,
+   "espn_id": 3899949,
+   "df_id": 2481,
+   "slug": "pavel-zacha",
+   "name": "Pavel Zacha",
+   "pos": "F",
+   "nhl_team": "BOS",
+   "number": 18,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8478401.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3899949.png",
+   "injury": null,
+   "points": 32,
+   "gp": 38,
+   "stats": {
+    "G": 10,
+    "A": 19,
+    "GWG": 3,
+    "HT": 0
+   },
+   "proj": 67.9,
+   "proj_left": 35.9,
+   "games_left": 43.0,
+   "proj_gp": 81.0,
+   "sources": {
+    "ESPN": 68.6,
+    "NHL.com": 68.9,
+    "CBS": 69.4,
+    "HockeyBangers": 64.8
+   },
+   "age": 29.7
+  },
+  {
+   "nhl_id": 8482175,
+   "espn_id": 4697438,
+   "df_id": 31777,
+   "slug": "jj-peterka",
+   "name": "JJ Peterka",
+   "pos": "F",
+   "nhl_team": "BOS",
+   "number": 10,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482175.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4697438.png",
+   "injury": null,
+   "points": 32,
+   "gp": 39,
+   "stats": {
+    "G": 12,
+    "A": 18,
+    "GWG": 2,
+    "HT": 0
+   },
+   "proj": 67.5,
+   "proj_left": 35.5,
+   "games_left": 45.0,
+   "proj_gp": 84.0,
+   "sources": {
+    "ESPN": 66.1,
+    "NHL.com": 67.9,
+    "CBS": null,
+    "HockeyBangers": 68.5
+   },
+   "age": 25.0
+  },
+  {
    "nhl_id": 8482702,
    "espn_id": 4874899,
    "df_id": 34617,
@@ -8024,22 +8088,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3899978.png",
    "injury": null,
    "points": 32,
-   "gp": 39,
+   "gp": 40,
    "stats": {
     "G": 16,
     "A": 13,
     "GWG": 3,
     "HT": 0
    },
-   "proj": 65.8,
-   "proj_left": 33.8,
-   "games_left": 42.0,
+   "proj": 64.6,
+   "proj_left": 32.6,
+   "games_left": 41.0,
    "proj_gp": 81.0,
    "sources": {
-    "ESPN": 62.8,
-    "NHL.com": 66.4,
-    "CBS": 69.1,
-    "HockeyBangers": 64.8
+    "ESPN": 61.7,
+    "NHL.com": 65.2,
+    "CBS": 67.8,
+    "HockeyBangers": 63.6
    },
    "age": 30.2
   },
@@ -8106,70 +8170,6 @@
     "HockeyBangers": 68.8
    },
    "age": 24.1
-  },
-  {
-   "nhl_id": 8478401,
-   "espn_id": 3899949,
-   "df_id": 2481,
-   "slug": "pavel-zacha",
-   "name": "Pavel Zacha",
-   "pos": "F",
-   "nhl_team": "BOS",
-   "number": 18,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8478401.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3899949.png",
-   "injury": null,
-   "points": 31,
-   "gp": 37,
-   "stats": {
-    "G": 10,
-    "A": 18,
-    "GWG": 3,
-    "HT": 0
-   },
-   "proj": 67.6,
-   "proj_left": 36.6,
-   "games_left": 44.0,
-   "proj_gp": 81.0,
-   "sources": {
-    "ESPN": 68.3,
-    "NHL.com": 68.6,
-    "CBS": 69.2,
-    "HockeyBangers": 64.3
-   },
-   "age": 29.7
-  },
-  {
-   "nhl_id": 8482175,
-   "espn_id": 4697438,
-   "df_id": 31777,
-   "slug": "jj-peterka",
-   "name": "JJ Peterka",
-   "pos": "F",
-   "nhl_team": "BOS",
-   "number": 10,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482175.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4697438.png",
-   "injury": null,
-   "points": 31,
-   "gp": 38,
-   "stats": {
-    "G": 12,
-    "A": 17,
-    "GWG": 2,
-    "HT": 0
-   },
-   "proj": 67.2,
-   "proj_left": 36.2,
-   "games_left": 46.0,
-   "proj_gp": 84.0,
-   "sources": {
-    "ESPN": 65.7,
-    "NHL.com": 67.6,
-    "CBS": null,
-    "HockeyBangers": 68.2
-   },
-   "age": 25.0
   },
   {
    "nhl_id": 8474586,
@@ -8313,22 +8313,22 @@
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4565244.png",
    "injury": null,
    "points": 31,
-   "gp": 38,
+   "gp": 39,
    "stats": {
     "G": 13,
     "A": 13,
     "GWG": 4,
     "HT": 1
    },
-   "proj": 61.2,
-   "proj_left": 30.2,
-   "games_left": 44.0,
+   "proj": 60.2,
+   "proj_left": 29.2,
+   "games_left": 43.0,
    "proj_gp": 82.0,
    "sources": {
-    "ESPN": 61.3,
+    "ESPN": 60.3,
     "NHL.com": null,
     "CBS": null,
-    "HockeyBangers": 61.1
+    "HockeyBangers": 60.1
    },
    "age": 25.6
   },
@@ -13270,8 +13270,8 @@
  "headline": [
   "D. Archambault garde la tête, 29 points devant S. Marcoux.",
   "Connor McDavid (D. Archambault) : 4 points de pool depuis ce matin.",
-  "Dylan Larkin (D. Archambault) est maintenant blessé.",
-  "Juraj Slafkovsky (M. Gosselin) est maintenant blessé."
+  "Les odds de F. Fusey passent de 33,1 % à 36,0 %.",
+  "Dylan Larkin (D. Archambault) est maintenant blessé."
  ],
  "week": {
   "start": "2026-12-21",
@@ -13329,87 +13329,87 @@
  },
  "pace": {
   "1": {
-   "gp": 412,
+   "gp": 413,
    "points": 471,
-   "ppg": 1.143,
-   "left": 501,
+   "ppg": 1.14,
+   "left": 499,
    "left_vs_avg": -2
   },
   "2": {
-   "gp": 374,
+   "gp": 377,
    "points": 421,
-   "ppg": 1.126,
-   "left": 504,
-   "left_vs_avg": 1
+   "ppg": 1.117,
+   "left": 501,
+   "left_vs_avg": 0
   },
   "3": {
-   "gp": 376,
+   "gp": 378,
    "points": 436,
-   "ppg": 1.16,
-   "left": 509,
+   "ppg": 1.153,
+   "left": 507,
    "left_vs_avg": 6
   },
   "4": {
-   "gp": 383,
-   "points": 372,
-   "ppg": 0.971,
-   "left": 507,
-   "left_vs_avg": 4
+   "gp": 386,
+   "points": 375,
+   "ppg": 0.972,
+   "left": 503,
+   "left_vs_avg": 2
   },
   "5": {
-   "gp": 362,
+   "gp": 363,
    "points": 349,
-   "ppg": 0.964,
-   "left": 507,
-   "left_vs_avg": 4
+   "ppg": 0.961,
+   "left": 506,
+   "left_vs_avg": 5
   },
   "6": {
    "gp": 392,
    "points": 431,
    "ppg": 1.099,
-   "left": 503,
-   "left_vs_avg": 0
+   "left": 502,
+   "left_vs_avg": 1
   },
   "7": {
-   "gp": 369,
-   "points": 430,
-   "ppg": 1.165,
-   "left": 506,
-   "left_vs_avg": 3
+   "gp": 370,
+   "points": 432,
+   "ppg": 1.168,
+   "left": 505,
+   "left_vs_avg": 4
   },
   "8": {
-   "gp": 386,
-   "points": 328,
-   "ppg": 0.85,
-   "left": 498,
-   "left_vs_avg": -5
+   "gp": 389,
+   "points": 329,
+   "ppg": 0.846,
+   "left": 495,
+   "left_vs_avg": -6
   },
   "9": {
-   "gp": 387,
-   "points": 414,
+   "gp": 388,
+   "points": 415,
    "ppg": 1.07,
-   "left": 494,
-   "left_vs_avg": -9
+   "left": 493,
+   "left_vs_avg": -8
   },
   "10": {
-   "gp": 353,
-   "points": 382,
-   "ppg": 1.082,
-   "left": 499,
-   "left_vs_avg": -4
+   "gp": 356,
+   "points": 383,
+   "ppg": 1.076,
+   "left": 495,
+   "left_vs_avg": -6
   },
   "11": {
-   "gp": 400,
+   "gp": 401,
    "points": 442,
-   "ppg": 1.105,
-   "left": 504,
+   "ppg": 1.102,
+   "left": 502,
    "left_vs_avg": 1
   },
   "12": {
-   "gp": 391,
+   "gp": 392,
    "points": 310,
-   "ppg": 0.793,
-   "left": 502,
+   "ppg": 0.791,
+   "left": 500,
    "left_vs_avg": -1
   }
  },
@@ -17283,7 +17283,7 @@
     "manager_id": 11,
     "gap": 29,
     "left_diff": -3,
-    "ppg": 1.105
+    "ppg": 1.102
    },
    "catch_weeks": null,
    "caught_weeks": null
@@ -17293,76 +17293,76 @@
     "manager_id": 1,
     "gap": 29,
     "left_diff": 3,
-    "ppg": 1.143
+    "ppg": 1.14
    },
    "behind": {
     "manager_id": 3,
     "gap": 6,
     "left_diff": -5,
-    "ppg": 1.16
+    "ppg": 1.153
    },
    "catch_weeks": null,
-   "caught_weeks": 2.7
+   "caught_weeks": 2.8
   },
   "3": {
    "ahead": {
     "manager_id": 11,
     "gap": 6,
     "left_diff": 5,
-    "ppg": 1.105
-   },
-   "behind": {
-    "manager_id": 6,
-    "gap": 5,
-    "left_diff": 6,
-    "ppg": 1.099
-   },
-   "catch_weeks": 2.7,
-   "caught_weeks": null
-  },
-  "6": {
-   "ahead": {
-    "manager_id": 3,
-    "gap": 5,
-    "left_diff": -6,
-    "ppg": 1.16
+    "ppg": 1.102
    },
    "behind": {
     "manager_id": 7,
-    "gap": 1,
-    "left_diff": -3,
-    "ppg": 1.165
+    "gap": 4,
+    "left_diff": 2,
+    "ppg": 1.168
    },
-   "catch_weeks": null,
-   "caught_weeks": 0.4
+   "catch_weeks": 2.8,
+   "caught_weeks": 11.3
   },
   "7": {
    "ahead": {
+    "manager_id": 3,
+    "gap": 4,
+    "left_diff": -2,
+    "ppg": 1.153
+   },
+   "behind": {
     "manager_id": 6,
     "gap": 1,
     "left_diff": 3,
     "ppg": 1.099
    },
+   "catch_weeks": 11.3,
+   "caught_weeks": null
+  },
+  "6": {
+   "ahead": {
+    "manager_id": 7,
+    "gap": 1,
+    "left_diff": -3,
+    "ppg": 1.168
+   },
    "behind": {
     "manager_id": 2,
-    "gap": 9,
-    "left_diff": 2,
-    "ppg": 1.126
+    "gap": 10,
+    "left_diff": 1,
+    "ppg": 1.117
    },
-   "catch_weeks": 0.4,
+   "catch_weeks": null,
    "caught_weeks": null
   },
   "2": {
    "ahead": {
-    "manager_id": 7,
-    "gap": 9,
-    "left_diff": -2,
-    "ppg": 1.165
+    "manager_id": 6,
+    "gap": 10,
+    "left_diff": -1,
+    "ppg": 1.099
    },
    "behind": {
     "manager_id": 9,
-    "gap": 7,
-    "left_diff": 10,
+    "gap": 6,
+    "left_diff": 8,
     "ppg": 1.07
    },
    "catch_weeks": null,
@@ -17371,15 +17371,15 @@
   "9": {
    "ahead": {
     "manager_id": 2,
-    "gap": 7,
-    "left_diff": -10,
-    "ppg": 1.126
+    "gap": 6,
+    "left_diff": -8,
+    "ppg": 1.117
    },
    "behind": {
     "manager_id": 10,
     "gap": 32,
-    "left_diff": -5,
-    "ppg": 1.082
+    "left_diff": -2,
+    "ppg": 1.076
    },
    "catch_weeks": null,
    "caught_weeks": null
@@ -17388,14 +17388,14 @@
    "ahead": {
     "manager_id": 9,
     "gap": 32,
-    "left_diff": 5,
+    "left_diff": 2,
     "ppg": 1.07
    },
    "behind": {
     "manager_id": 4,
-    "gap": 10,
+    "gap": 8,
     "left_diff": -8,
-    "ppg": 0.971
+    "ppg": 0.972
    },
    "catch_weeks": null,
    "caught_weeks": null
@@ -17403,15 +17403,15 @@
   "4": {
    "ahead": {
     "manager_id": 10,
-    "gap": 10,
+    "gap": 8,
     "left_diff": 8,
-    "ppg": 1.082
+    "ppg": 1.076
    },
    "behind": {
     "manager_id": 5,
-    "gap": 23,
-    "left_diff": 0,
-    "ppg": 0.964
+    "gap": 26,
+    "left_diff": -3,
+    "ppg": 0.961
    },
    "catch_weeks": null,
    "caught_weeks": null
@@ -17419,15 +17419,15 @@
   "5": {
    "ahead": {
     "manager_id": 4,
-    "gap": 23,
-    "left_diff": 0,
-    "ppg": 0.971
+    "gap": 26,
+    "left_diff": 3,
+    "ppg": 0.972
    },
    "behind": {
     "manager_id": 8,
-    "gap": 21,
-    "left_diff": 9,
-    "ppg": 0.85
+    "gap": 20,
+    "left_diff": 11,
+    "ppg": 0.846
    },
    "catch_weeks": null,
    "caught_weeks": null
@@ -17435,15 +17435,15 @@
   "8": {
    "ahead": {
     "manager_id": 5,
-    "gap": 21,
-    "left_diff": -9,
-    "ppg": 0.964
+    "gap": 20,
+    "left_diff": -11,
+    "ppg": 0.961
    },
    "behind": {
     "manager_id": 12,
-    "gap": 18,
-    "left_diff": -4,
-    "ppg": 0.793
+    "gap": 19,
+    "left_diff": -5,
+    "ppg": 0.791
    },
    "catch_weeks": null,
    "caught_weeks": null
@@ -17451,9 +17451,9 @@
   "12": {
    "ahead": {
     "manager_id": 8,
-    "gap": 18,
-    "left_diff": 4,
-    "ppg": 0.85
+    "gap": 19,
+    "left_diff": 5,
+    "ppg": 0.846
    },
    "behind": null,
    "catch_weeks": null,
