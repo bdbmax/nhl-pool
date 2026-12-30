@@ -6,7 +6,7 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2026-12-30T17:09+00:00",
+ "generated": "2026-12-30T17:39+00:00",
  "as_of": "2026-12-30",
  "season_start": "2026-09-29",
  "season_started": true,
@@ -7916,38 +7916,6 @@
    "age": 24.2
   },
   {
-   "nhl_id": 8482097,
-   "espn_id": 4697389,
-   "df_id": 29241,
-   "slug": "jack-quinn",
-   "name": "Jack Quinn",
-   "pos": "F",
-   "nhl_team": "BUF",
-   "number": 22,
-   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482097.png",
-   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4697389.png",
-   "injury": null,
-   "points": 34,
-   "gp": 39,
-   "stats": {
-    "G": 18,
-    "A": 16,
-    "GWG": 0,
-    "HT": 0
-   },
-   "proj": 68.1,
-   "proj_left": 34.1,
-   "games_left": 44.0,
-   "proj_gp": 83.0,
-   "sources": {
-    "ESPN": 66.4,
-    "NHL.com": 68.1,
-    "CBS": 69.5,
-    "HockeyBangers": 68.5
-   },
-   "age": 25.3
-  },
-  {
    "nhl_id": 8482702,
    "espn_id": 4874899,
    "df_id": 34617,
@@ -7978,6 +7946,38 @@
     "HockeyBangers": 65.2
    },
    "age": 23.8
+  },
+  {
+   "nhl_id": 8482097,
+   "espn_id": 4697389,
+   "df_id": 29241,
+   "slug": "jack-quinn",
+   "name": "Jack Quinn",
+   "pos": "F",
+   "nhl_team": "BUF",
+   "number": 22,
+   "photo": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482097.png",
+   "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/4697389.png",
+   "injury": "Out",
+   "points": 34,
+   "gp": 39,
+   "stats": {
+    "G": 18,
+    "A": 16,
+    "GWG": 0,
+    "HT": 0
+   },
+   "proj": 65.8,
+   "proj_left": 31.8,
+   "games_left": 41.0,
+   "proj_gp": 80.0,
+   "sources": {
+    "ESPN": 64.2,
+    "NHL.com": 65.8,
+    "CBS": 67.0,
+    "HockeyBangers": 66.1
+   },
+   "age": 25.3
   },
   {
    "nhl_id": 8481617,
