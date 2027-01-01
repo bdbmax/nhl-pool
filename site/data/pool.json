@@ -6,8 +6,8 @@
   "CBS",
   "HockeyBangers"
  ],
- "generated": "2027-01-01T10:38+00:00",
- "as_of": "2026-12-31",
+ "generated": "2027-01-01T17:08+00:00",
+ "as_of": "2027-01-01",
  "season_start": "2026-09-29",
  "season_started": true,
  "games_played": 40.6,
@@ -54,7 +54,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 0.8
+   "win_change": -0.0
   },
   {
    "id": 7,
@@ -82,7 +82,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.3
+   "win_change": -0.0
   },
   {
    "id": 3,
@@ -110,7 +110,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -1.2
+   "win_change": -0.0
   },
   {
    "id": 11,
@@ -126,7 +126,7 @@
    "finish_odds": [
     2.0,
     4.5,
-    7.9,
+    7.8,
     12.2,
     16.6,
     19.4,
@@ -138,7 +138,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": 0.0
   },
   {
    "id": 6,
@@ -166,7 +166,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 1.1
+   "win_change": -0.0
   },
   {
    "id": 2,
@@ -194,7 +194,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": -0.5
+   "win_change": 0.0
   },
   {
    "id": 9,
@@ -222,7 +222,7 @@
     0.0
    ],
    "rank_change": 0,
-   "win_change": 0.1
+   "win_change": 0.0
   },
   {
    "id": 4,
@@ -250,7 +250,7 @@
     0.5
    ],
    "rank_change": 0,
-   "win_change": -0.1
+   "win_change": -0.0
   },
   {
    "id": 10,
@@ -278,7 +278,7 @@
     0.3
    ],
    "rank_change": 0,
-   "win_change": 0.2
+   "win_change": 0.1
   },
   {
    "id": 5,
@@ -690,7 +690,7 @@
    "sources": {
     "ESPN": 99.9,
     "NHL.com": null,
-    "CBS": 94.8,
+    "CBS": 94.9,
     "HockeyBangers": null
    },
    "age": 24.1,
@@ -1210,7 +1210,7 @@
    "sources": {
     "ESPN": 89.4,
     "NHL.com": 88.9,
-    "CBS": 88.3,
+    "CBS": 88.4,
     "HockeyBangers": 89.4
    },
    "age": 24.8,
@@ -2546,7 +2546,7 @@
    "sources": {
     "ESPN": 42.4,
     "NHL.com": 44.6,
-    "CBS": 43.1,
+    "CBS": 43.2,
     "HockeyBangers": 39.1
    },
    "age": 26.8,
@@ -2732,7 +2732,7 @@
    "sources": {
     "ESPN": 52.8,
     "NHL.com": 53.3,
-    "CBS": 52.8,
+    "CBS": 52.9,
     "HockeyBangers": 52.4
    },
    "age": 25.9,
@@ -2881,7 +2881,7 @@
    "sources": {
     "ESPN": 97.5,
     "NHL.com": 97.3,
-    "CBS": 102.0,
+    "CBS": 101.9,
     "HockeyBangers": 96.1
    },
    "age": 32.4,
@@ -3282,8 +3282,8 @@
     "GWG": 0,
     "HT": 0
    },
-   "proj": 39.5,
-   "proj_left": 29.5,
+   "proj": 39.6,
+   "proj_left": 29.6,
    "games_left": 38.0,
    "proj_gp": 59.0,
    "sources": {
@@ -3511,7 +3511,7 @@
    "sources": {
     "ESPN": 77.4,
     "NHL.com": 80.3,
-    "CBS": 82.6,
+    "CBS": 82.5,
     "HockeyBangers": 76.5
    },
    "age": 31.2,
@@ -3660,7 +3660,7 @@
    "sources": {
     "ESPN": 62.6,
     "NHL.com": 63.0,
-    "CBS": 66.9,
+    "CBS": 67.0,
     "HockeyBangers": 63.2
    },
    "age": 30.2,
@@ -3903,7 +3903,7 @@
    "number": 32,
    "photo": "https://assets.nhle.com/mugs/nhl/20262027/DET/8478470.png",
    "photo_fallback": "https://a.espncdn.com/i/headshots/nhl/players/full/3942714.png",
-   "injury": "IR",
+   "injury": null,
    "points": 0,
    "gp": 0,
    "stats": {
@@ -4996,7 +4996,7 @@
    "sources": {
     "ESPN": 28.0,
     "NHL.com": 29.3,
-    "CBS": 30.1,
+    "CBS": 30.0,
     "HockeyBangers": 30.1
    },
    "age": 29.9,
@@ -6222,7 +6222,7 @@
    "sources": {
     "ESPN": 72.0,
     "NHL.com": null,
-    "CBS": 69.7,
+    "CBS": 69.8,
     "HockeyBangers": null
    },
    "age": 33.6,
@@ -7032,8 +7032,8 @@
     "SO": 3,
     "G": 0
    },
-   "proj": 94.1,
-   "proj_left": 49.1,
+   "proj": 94.0,
+   "proj_left": 49.0,
    "games_left": 34.0,
    "proj_gp": 64.0,
    "sources": {
@@ -7217,8 +7217,8 @@
     "GWG": 2,
     "HT": 2
    },
-   "proj": 63.8,
-   "proj_left": 32.8,
+   "proj": 63.7,
+   "proj_left": 32.7,
    "games_left": 40.0,
    "proj_gp": 80.0,
    "sources": {
@@ -13553,63 +13553,62 @@
    ]
   }
  ],
- "update": "morning",
- "compared_to": "2026-12-31",
- "since": "depuis hier",
+ "update": "evening",
+ "compared_to": "2027-01-01",
+ "since": "depuis ce matin",
  "headline": [
-  "D. Archambault garde la tête, 30 points devant F. Fusey.",
-  "Lane Hutson (B. Belanger) : 4 points de pool hier."
+  "D. Archambault garde la tête, 30 points devant F. Fusey."
  ],
  "week": {
   "start": "2026-12-28",
   "end": "2027-01-03",
   "managers": {
    "1": {
-    "left": 17,
+    "left": 12,
     "total": 36
    },
    "2": {
-    "left": 16,
+    "left": 12,
     "total": 37
    },
    "3": {
-    "left": 14,
+    "left": 12,
     "total": 38
    },
    "4": {
-    "left": 11,
+    "left": 9,
     "total": 32
    },
    "5": {
-    "left": 15,
+    "left": 13,
     "total": 36
    },
    "6": {
-    "left": 18,
+    "left": 13,
     "total": 40
    },
    "7": {
-    "left": 14,
+    "left": 13,
     "total": 37
    },
    "8": {
-    "left": 15,
+    "left": 12,
     "total": 37
    },
    "9": {
-    "left": 15,
+    "left": 12,
     "total": 32
    },
    "10": {
-    "left": 17,
+    "left": 12,
     "total": 34
    },
    "11": {
-    "left": 17,
+    "left": 13,
     "total": 37
    },
    "12": {
-    "left": 12,
+    "left": 10,
     "total": 33
    }
   }
